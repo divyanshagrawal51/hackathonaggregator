@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T13:55:48.802641+00:00",
-  "count": 352,
+  "generated_at": "2026-12-09T15:55:20.660939+00:00",
+  "count": 358,
   "hackathons": [
     {
       "source": "devpost",
@@ -18,7 +18,7 @@
         "Education",
         "Web"
       ],
-      "participants": 143,
+      "participants": 146,
       "first_seen": "2026-11-05T10:19:00.955043+00:00",
       "is_new": false
     },
@@ -38,7 +38,7 @@
         "Machine Learning/AI",
         "Social Good"
       ],
-      "participants": 48,
+      "participants": 52,
       "first_seen": "2026-11-12T10:37:55.180863+00:00",
       "is_new": false
     },
@@ -58,7 +58,7 @@
         "Machine Learning/AI",
         "Web"
       ],
-      "participants": 72,
+      "participants": 77,
       "first_seen": "2026-10-30T09:34:57.636977+00:00",
       "is_new": false
     },
@@ -76,7 +76,7 @@
       "themes": [
         "Quizzes & Treasure Hunt"
       ],
-      "participants": 877,
+      "participants": 903,
       "first_seen": "2026-11-24T13:15:20.064174+00:00",
       "is_new": false
     },
@@ -94,7 +94,7 @@
       "themes": [
         "Software Development"
       ],
-      "participants": 75,
+      "participants": 121,
       "first_seen": "2026-12-07T12:38:50.025905+00:00",
       "is_new": false
     },
@@ -113,7 +113,7 @@
         "Software Development",
         "Quizzes & Treasure Hunt"
       ],
-      "participants": 377,
+      "participants": 421,
       "first_seen": "2026-11-26T11:51:46.694033+00:00",
       "is_new": false
     },
@@ -132,7 +132,7 @@
         "Software Development",
         "Quizzes & Treasure Hunt"
       ],
-      "participants": 295,
+      "participants": 344,
       "first_seen": "2026-11-22T10:41:06.197987+00:00",
       "is_new": false
     },
@@ -151,7 +151,7 @@
         "Software Development",
         "Quizzes & Treasure Hunt"
       ],
-      "participants": 251,
+      "participants": 330,
       "first_seen": "2026-11-22T10:41:06.197987+00:00",
       "is_new": false
     },
@@ -170,27 +170,8 @@
         "Data Science",
         "Quizzes & Treasure Hunt"
       ],
-      "participants": 187,
+      "participants": 245,
       "first_seen": "2026-11-22T10:41:06.197987+00:00",
-      "is_new": false
-    },
-    {
-      "source": "unstop",
-      "title": "Rack It Up 2026: 48-Hour Online Hackathon by Rack'Em",
-      "url": "https://unstop.com/hackathons/rack-it-up-2026-48-hour-online-hackathon-by-rackem-karma-enterprises-1777639",
-      "thumbnail_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6adf953095123_rackitup-unstop-logo.png",
-      "mode": "online",
-      "location": null,
-      "college": null,
-      "organizer": "Karma Enterprises",
-      "deadline": "2026-12-09T13:30:00+05:30",
-      "prize_text": "\u20b93,000",
-      "themes": [
-        "Software Development",
-        "Cloud Computing"
-      ],
-      "participants": 3462,
-      "first_seen": "2026-10-30T09:34:57.636977+00:00",
       "is_new": false
     },
     {
@@ -207,7 +188,7 @@
       "themes": [
         "Software Development"
       ],
-      "participants": 218,
+      "participants": 251,
       "first_seen": "2026-11-24T13:15:20.064174+00:00",
       "is_new": false
     },
@@ -225,7 +206,7 @@
       "themes": [
         "Cyber Security"
       ],
-      "participants": 816,
+      "participants": 839,
       "first_seen": "2026-11-11T10:16:22.190781+00:00",
       "is_new": false
     },
@@ -243,7 +224,7 @@
       "themes": [
         "Software Development"
       ],
-      "participants": 255,
+      "participants": 257,
       "first_seen": "2026-11-05T10:19:00.955043+00:00",
       "is_new": false
     },
@@ -281,8 +262,27 @@
         "Strategy & Planning",
         "Quizzes & Treasure Hunt"
       ],
-      "participants": 400,
+      "participants": 411,
       "first_seen": "2026-11-07T09:36:30.500237+00:00",
+      "is_new": false
+    },
+    {
+      "source": "unstop",
+      "title": "OrbitX - Premier Hackathon by Cosmos: The Science Club",
+      "url": "https://unstop.com/hackathons/orbitx-premier-hackathon-by-cosmos-the-science-club-manipal-university-mu-jaipur-1801235",
+      "thumbnail_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6af01c9a4c9f5_cosmoslogo.png",
+      "mode": "hybrid",
+      "location": "Jaipur, Rajasthan",
+      "college": null,
+      "organizer": "Manipal University (MU), Jaipur",
+      "deadline": "2027-01-05T00:00:00+05:30",
+      "prize_text": "\u20b910,000",
+      "themes": [
+        "Software Development",
+        "Event Management"
+      ],
+      "participants": 21,
+      "first_seen": "2026-12-08T13:55:48.802631+00:00",
       "is_new": false
     },
     {
@@ -300,28 +300,9 @@
         "Product Design",
         "UI/UX Design"
       ],
-      "participants": 16,
+      "participants": 38,
       "first_seen": "2026-12-08T13:55:48.802631+00:00",
-      "is_new": true
-    },
-    {
-      "source": "unstop",
-      "title": "OrbitX - Premier Hackathon by Cosmos: The Science Club",
-      "url": "https://unstop.com/hackathons/orbitx-premier-hackathon-by-cosmos-the-science-club-manipal-university-mu-jaipur-1801235",
-      "thumbnail_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6af01c9a4c9f5_cosmoslogo.png",
-      "mode": "hybrid",
-      "location": "Jaipur, Rajasthan",
-      "college": null,
-      "organizer": "Manipal University (MU), Jaipur",
-      "deadline": "2027-01-05T00:00:00+05:30",
-      "prize_text": "\u20b910,000",
-      "themes": [
-        "Software Development",
-        "Event Management"
-      ],
-      "participants": 9,
-      "first_seen": "2026-12-08T13:55:48.802631+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "unstop",
@@ -338,26 +319,7 @@
         "Conferences",
         "Artificial Intelligence"
       ],
-      "participants": 98,
-      "first_seen": "2026-12-03T01:34:09.465181+00:00",
-      "is_new": false
-    },
-    {
-      "source": "unstop",
-      "title": "OfEd Agent Engineering Hackathon 2026: Data, Evals & Optimisation \u2013 Build and Measure AI Agents",
-      "url": "https://unstop.com/hackathons/ofed-agent-engineering-hackathon-2026-data-evals-optimisation-build-and-measure-ai-agents-ofpeople-foundation-1840412",
-      "thumbnail_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b1028d44d88e_organisation_image-jAYD8NfLdU1436358579jnb2YZNStd.png",
-      "mode": "online",
-      "location": null,
-      "college": null,
-      "organizer": "Ofpeople Foundation",
-      "deadline": "2026-12-16T00:00:00+05:30",
-      "prize_text": "\u20b910,000",
-      "themes": [
-        "Model Training & Evaluation",
-        "Agentic AI Engineer"
-      ],
-      "participants": 85,
+      "participants": 112,
       "first_seen": "2026-12-03T01:34:09.465181+00:00",
       "is_new": false
     },
@@ -375,8 +337,27 @@
       "themes": [
         "Investment Management"
       ],
-      "participants": 6,
+      "participants": 7,
       "first_seen": "2026-11-25T12:04:54.748675+00:00",
+      "is_new": false
+    },
+    {
+      "source": "unstop",
+      "title": "OfEd Agent Engineering Hackathon 2026: Data, Evals & Optimisation \u2013 Build and Measure AI Agents",
+      "url": "https://unstop.com/hackathons/ofed-agent-engineering-hackathon-2026-data-evals-optimisation-build-and-measure-ai-agents-ofpeople-foundation-1840412",
+      "thumbnail_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b1028d44d88e_organisation_image-jAYD8NfLdU1436358579jnb2YZNStd.png",
+      "mode": "online",
+      "location": null,
+      "college": null,
+      "organizer": "Ofpeople Foundation",
+      "deadline": "2026-12-16T00:00:00+05:30",
+      "prize_text": "\u20b910,000",
+      "themes": [
+        "Model Training & Evaluation",
+        "Agentic AI Engineer"
+      ],
+      "participants": 106,
+      "first_seen": "2026-12-03T01:34:09.465181+00:00",
       "is_new": false
     },
     {
@@ -394,7 +375,7 @@
         "Artificial Intelligence",
         "IoT Engineerig"
       ],
-      "participants": 109,
+      "participants": 111,
       "first_seen": "2026-12-01T20:23:30.726176+00:00",
       "is_new": false
     },
@@ -413,7 +394,7 @@
         "Agentic AI Engineer",
         "AI Engineering"
       ],
-      "participants": 1215,
+      "participants": 1332,
       "first_seen": "2026-11-27T11:44:13.717157+00:00",
       "is_new": false
     },
@@ -431,7 +412,7 @@
       "themes": [
         "Software Development"
       ],
-      "participants": 292,
+      "participants": 315,
       "first_seen": "2026-11-26T11:51:46.694033+00:00",
       "is_new": false
     },
@@ -449,7 +430,7 @@
       "themes": [
         "AI Engineering"
       ],
-      "participants": 751,
+      "participants": 834,
       "first_seen": "2026-11-25T12:04:54.748675+00:00",
       "is_new": false
     },
@@ -468,7 +449,7 @@
         "Prompt Engineering",
         "Artificial Intelligence"
       ],
-      "participants": 194,
+      "participants": 196,
       "first_seen": "2026-12-03T01:34:09.465181+00:00",
       "is_new": false
     },
@@ -486,7 +467,7 @@
       "themes": [
         "Project Management"
       ],
-      "participants": 95,
+      "participants": 98,
       "first_seen": "2026-11-12T10:37:55.180863+00:00",
       "is_new": false
     },
@@ -505,7 +486,7 @@
         "Data Science",
         "Quizzes & Treasure Hunt"
       ],
-      "participants": 320,
+      "participants": 324,
       "first_seen": "2026-11-08T09:51:21.322423+00:00",
       "is_new": false
     },
@@ -524,7 +505,7 @@
         "Quizzes & Treasure Hunt",
         "Cyber Security"
       ],
-      "participants": 622,
+      "participants": 645,
       "first_seen": "2026-11-07T09:36:30.500237+00:00",
       "is_new": false
     },
@@ -542,7 +523,7 @@
       "themes": [
         "Quizzes & Treasure Hunt"
       ],
-      "participants": 363,
+      "participants": 443,
       "first_seen": "2026-11-25T12:04:54.748675+00:00",
       "is_new": false
     },
@@ -561,7 +542,7 @@
         "Software Development",
         "Quizzes & Treasure Hunt"
       ],
-      "participants": 779,
+      "participants": 815,
       "first_seen": "2026-11-08T09:51:21.322423+00:00",
       "is_new": false
     },
@@ -579,7 +560,7 @@
       "themes": [
         "Quizzes & Treasure Hunt"
       ],
-      "participants": 325,
+      "participants": 340,
       "first_seen": "2026-11-07T09:36:30.500237+00:00",
       "is_new": false
     },
@@ -598,7 +579,7 @@
         "Quizzes & Treasure Hunt",
         "Others"
       ],
-      "participants": 69,
+      "participants": 111,
       "first_seen": "2026-12-05T11:29:21.886488+00:00",
       "is_new": false
     },
@@ -617,7 +598,7 @@
         "Applied AI",
         "Prompt Engineering"
       ],
-      "participants": 131,
+      "participants": 142,
       "first_seen": "2026-11-27T11:44:13.717157+00:00",
       "is_new": false
     },
@@ -636,7 +617,7 @@
         "Software Development",
         "Quizzes & Treasure Hunt"
       ],
-      "participants": 194,
+      "participants": 200,
       "first_seen": "2026-11-15T10:22:25.573096+00:00",
       "is_new": false
     },
@@ -655,7 +636,7 @@
         "Frontend Development",
         "UI/UX Design"
       ],
-      "participants": 1309,
+      "participants": 1351,
       "first_seen": "2026-11-10T10:45:27.219846+00:00",
       "is_new": false
     },
@@ -674,7 +655,7 @@
         "Software Development",
         "Quizzes & Treasure Hunt"
       ],
-      "participants": 504,
+      "participants": 524,
       "first_seen": "2026-11-09T10:52:46.688746+00:00",
       "is_new": false
     },
@@ -693,7 +674,7 @@
         "Software Development",
         "Quizzes & Treasure Hunt"
       ],
-      "participants": 670,
+      "participants": 698,
       "first_seen": "2026-11-07T09:36:30.500237+00:00",
       "is_new": false
     },
@@ -712,7 +693,7 @@
         "Applied Research",
         "Project Management"
       ],
-      "participants": 239,
+      "participants": 250,
       "first_seen": "2026-10-18T07:45:45.782337+00:00",
       "is_new": false
     },
@@ -731,7 +712,7 @@
         "Cyber Security",
         "Ethical Hacking"
       ],
-      "participants": 405,
+      "participants": 418,
       "first_seen": "2026-10-06T09:45:22.810061+00:00",
       "is_new": false
     },
@@ -750,7 +731,7 @@
         "Strategy & Planning",
         "Software Development"
       ],
-      "participants": 556,
+      "participants": 586,
       "first_seen": "2026-11-22T10:41:06.197987+00:00",
       "is_new": false
     },
@@ -769,7 +750,7 @@
         "Quizzes & Treasure Hunt",
         "Online Gaming & Esports"
       ],
-      "participants": 51,
+      "participants": 58,
       "first_seen": "2026-12-01T20:23:30.726176+00:00",
       "is_new": false
     },
@@ -788,7 +769,7 @@
         "Quizzes & Treasure Hunt",
         "Cyber Security"
       ],
-      "participants": 3983,
+      "participants": 4138,
       "first_seen": "2026-11-02T10:30:24.716202+00:00",
       "is_new": false
     },
@@ -806,7 +787,7 @@
       "themes": [
         "Software Development"
       ],
-      "participants": 532,
+      "participants": 568,
       "first_seen": "2026-11-26T11:51:46.694033+00:00",
       "is_new": false
     },
@@ -819,12 +800,12 @@
       "location": "Tiruchengode, Tamil Nadu",
       "college": null,
       "organizer": "K.S. Rangasamy College Of Technology (KSRCT), Namakkal",
-      "deadline": "2026-12-09T00:00:00+05:30",
+      "deadline": "2026-12-09T23:59:00+05:30",
       "prize_text": "\u20b920,000",
       "themes": [
         "Sustainability Analysis"
       ],
-      "participants": 235,
+      "participants": 296,
       "first_seen": "2026-11-23T11:45:41.684785+00:00",
       "is_new": false
     },
@@ -842,7 +823,7 @@
       "themes": [
         "AI Engineering"
       ],
-      "participants": 701,
+      "participants": 718,
       "first_seen": "2026-11-20T10:53:35.480443+00:00",
       "is_new": false
     },
@@ -861,7 +842,7 @@
         "Software Development",
         "Quizzes & Treasure Hunt"
       ],
-      "participants": 820,
+      "participants": 853,
       "first_seen": "2026-10-29T09:18:12.575605+00:00",
       "is_new": false
     },
@@ -879,7 +860,7 @@
       "themes": [
         "Software Development"
       ],
-      "participants": 54,
+      "participants": 78,
       "first_seen": "2026-12-07T12:38:50.025905+00:00",
       "is_new": false
     },
@@ -892,13 +873,13 @@
       "location": "Navi Mumbai, Maharashtra",
       "college": null,
       "organizer": "D.Y. Patil Ramrao Adik Institute of Technology (RAIT), Navi Mumbai",
-      "deadline": "2026-12-17T00:00:00+05:30",
+      "deadline": "2026-12-27T00:00:00+05:30",
       "prize_text": "\u20b925,000",
       "themes": [
         "Software Development",
         "Quizzes & Treasure Hunt"
       ],
-      "participants": 58,
+      "participants": 75,
       "first_seen": "2026-12-06T11:22:06.475100+00:00",
       "is_new": false
     },
@@ -917,7 +898,7 @@
         "Software Development",
         "Quizzes & Treasure Hunt"
       ],
-      "participants": 373,
+      "participants": 408,
       "first_seen": "2026-12-03T01:34:09.465181+00:00",
       "is_new": false
     },
@@ -935,7 +916,7 @@
       "themes": [
         "Strategy & Planning"
       ],
-      "participants": 396,
+      "participants": 469,
       "first_seen": "2026-12-01T20:23:30.726176+00:00",
       "is_new": false
     },
@@ -954,7 +935,7 @@
         "Software Development",
         "Quizzes & Treasure Hunt"
       ],
-      "participants": 603,
+      "participants": 629,
       "first_seen": "2026-11-19T11:05:54.387244+00:00",
       "is_new": false
     },
@@ -973,7 +954,7 @@
         "Electronics Engineer",
         "Embedded Systems Engineer"
       ],
-      "participants": 348,
+      "participants": 364,
       "first_seen": "2026-11-07T09:36:30.500237+00:00",
       "is_new": false
     },
@@ -991,28 +972,8 @@
       "themes": [
         "Artificial Intelligence"
       ],
-      "participants": 1593,
+      "participants": 1662,
       "first_seen": "2026-11-07T09:36:30.500237+00:00",
-      "is_new": false
-    },
-    {
-      "source": "devpost",
-      "title": "PromptWarsXSyntaxSquad",
-      "url": "https://promptwarsxsyntaxsquad.devpost.com/",
-      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/013/992/datas/medium_square.png",
-      "mode": "online",
-      "location": "Online",
-      "college": null,
-      "organizer": "syntaxsquad",
-      "deadline": null,
-      "prize_text": "\u20b9 30,000",
-      "themes": [
-        "Beginner Friendly",
-        "Machine Learning/AI",
-        "Web"
-      ],
-      "participants": 191,
-      "first_seen": "2026-11-28T11:19:45.833919+00:00",
       "is_new": false
     },
     {
@@ -1030,9 +991,9 @@
         "Software Development",
         "Quizzes & Treasure Hunt"
       ],
-      "participants": 15,
+      "participants": 27,
       "first_seen": "2026-12-08T13:55:48.802631+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "unstop",
@@ -1049,9 +1010,9 @@
         "Software Development",
         "Quizzes & Treasure Hunt"
       ],
-      "participants": 0,
+      "participants": 1,
       "first_seen": "2026-12-08T13:55:48.802631+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "unstop",
@@ -1067,9 +1028,9 @@
       "themes": [
         "Embedded Systems Engineer"
       ],
-      "participants": 177,
+      "participants": 341,
       "first_seen": "2026-12-08T13:55:48.802631+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "unstop",
@@ -1085,7 +1046,7 @@
       "themes": [
         "Embedded Systems Engineer"
       ],
-      "participants": 396,
+      "participants": 430,
       "first_seen": "2026-11-24T13:15:20.064174+00:00",
       "is_new": false
     },
@@ -1103,7 +1064,7 @@
       "themes": [
         "Software Development"
       ],
-      "participants": 1588,
+      "participants": 1683,
       "first_seen": "2026-11-18T11:04:39.397075+00:00",
       "is_new": false
     },
@@ -1122,7 +1083,7 @@
         "Applied AI",
         "AI Engineering"
       ],
-      "participants": 2275,
+      "participants": 2321,
       "first_seen": "2026-11-07T09:36:30.500237+00:00",
       "is_new": false
     },
@@ -1140,7 +1101,7 @@
       "themes": [
         "Quizzes & Treasure Hunt"
       ],
-      "participants": 2410,
+      "participants": 2476,
       "first_seen": "2026-10-23T08:14:24.787660+00:00",
       "is_new": false
     },
@@ -1160,9 +1121,28 @@
         "Cybersecurity",
         "Machine Learning/AI"
       ],
-      "participants": 14,
+      "participants": 28,
       "first_seen": "2026-12-07T12:38:50.025905+00:00",
       "is_new": false
+    },
+    {
+      "source": "unstop",
+      "title": "HackCrypt 2.0: Beyond the Red Line",
+      "url": "https://unstop.com/hackathons/hackcrypt-20-beyond-the-red-line-thakur-ramnarayan-college-of-arts-and-commerce-1850696",
+      "thumbnail_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b18407c57744_uploadedmanual-6b099262ae541_img-20261111-wa0010.webp",
+      "mode": "offline",
+      "location": "Mumbai, Maharashtra",
+      "college": null,
+      "organizer": "Thakur Ramnarayan College of Arts and Commerce",
+      "deadline": "2026-12-22T00:00:00+05:30",
+      "prize_text": "\u20b940,000",
+      "themes": [
+        "Others",
+        "Cyber Security"
+      ],
+      "participants": 10,
+      "first_seen": "2026-12-09T15:55:20.660925+00:00",
+      "is_new": true
     },
     {
       "source": "unstop",
@@ -1179,7 +1159,7 @@
         "AI Engineering",
         "Agentic AI Engineer"
       ],
-      "participants": 278,
+      "participants": 318,
       "first_seen": "2026-11-23T11:45:41.684785+00:00",
       "is_new": false
     },
@@ -1199,8 +1179,26 @@
         "Software Development",
         "Quizzes & Treasure Hunt"
       ],
-      "participants": 61,
+      "participants": 87,
       "first_seen": "2026-12-08T13:55:48.802631+00:00",
+      "is_new": false
+    },
+    {
+      "source": "unstop",
+      "title": "RAGNATHON \u2013 Hackathon",
+      "url": "https://unstop.com/hackathons/ragnathon-hackathon-vision-beyond-tommorow-avantika-university-1833928",
+      "thumbnail_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b129dd6b3ef1_vbt_social_media_logo_377x376.png",
+      "mode": "hybrid",
+      "location": "Ujjain, Madhya Pradesh",
+      "college": null,
+      "organizer": "Avantika University",
+      "deadline": "2027-01-02T23:59:00+05:30",
+      "prize_text": "\u20b950,000",
+      "themes": [
+        "Software Development"
+      ],
+      "participants": 2,
+      "first_seen": "2026-12-09T15:55:20.660925+00:00",
       "is_new": true
     },
     {
@@ -1218,9 +1216,9 @@
         "Software Development",
         "Quizzes & Treasure Hunt"
       ],
-      "participants": 13,
+      "participants": 14,
       "first_seen": "2026-12-08T13:55:48.802631+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "unstop",
@@ -1238,7 +1236,7 @@
       ],
       "participants": 0,
       "first_seen": "2026-12-08T13:55:48.802631+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "unstop",
@@ -1255,27 +1253,8 @@
         "Software Development",
         "Quizzes & Treasure Hunt"
       ],
-      "participants": 401,
+      "participants": 472,
       "first_seen": "2026-12-04T03:53:32.500428+00:00",
-      "is_new": false
-    },
-    {
-      "source": "unstop",
-      "title": "SKYVEX'26",
-      "url": "https://unstop.com/hackathons/skyvex26-technocrats-institute-of-technology-1839159",
-      "thumbnail_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b0ef4f15c173_council.png",
-      "mode": "hybrid",
-      "location": "Bhopal, Madhya Pradesh",
-      "college": null,
-      "organizer": "Technocrats Institute of Technology",
-      "deadline": "2026-12-29T00:00:00+05:30",
-      "prize_text": "\u20b950,000",
-      "themes": [
-        "Software Development",
-        "Quizzes & Treasure Hunt"
-      ],
-      "participants": 508,
-      "first_seen": "2026-12-03T01:34:09.465181+00:00",
       "is_new": false
     },
     {
@@ -1385,7 +1364,7 @@
       "themes": [
         "Software Development"
       ],
-      "participants": 27,
+      "participants": 28,
       "first_seen": "2026-10-22T08:17:13.806980+00:00",
       "is_new": false
     },
@@ -1423,7 +1402,7 @@
         "Software Development",
         "Quizzes & Treasure Hunt"
       ],
-      "participants": 7,
+      "participants": 8,
       "first_seen": "2026-12-05T11:29:21.886488+00:00",
       "is_new": false
     },
@@ -1442,8 +1421,27 @@
         "Software Development",
         "Quizzes & Treasure Hunt"
       ],
-      "participants": 14,
+      "participants": 15,
       "first_seen": "2026-12-05T11:29:21.886488+00:00",
+      "is_new": false
+    },
+    {
+      "source": "unstop",
+      "title": "SKYVEX'26",
+      "url": "https://unstop.com/hackathons/skyvex26-technocrats-institute-of-technology-1839159",
+      "thumbnail_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b0ef4f15c173_council.png",
+      "mode": "hybrid",
+      "location": "Bhopal, Madhya Pradesh",
+      "college": null,
+      "organizer": "Technocrats Institute of Technology",
+      "deadline": "2026-12-29T00:00:00+05:30",
+      "prize_text": "\u20b950,000",
+      "themes": [
+        "Software Development",
+        "Quizzes & Treasure Hunt"
+      ],
+      "participants": 591,
+      "first_seen": "2026-12-03T01:34:09.465181+00:00",
       "is_new": false
     },
     {
@@ -1461,7 +1459,7 @@
         "Web Development",
         "UI/UX Design"
       ],
-      "participants": 877,
+      "participants": 951,
       "first_seen": "2026-11-27T11:44:13.717157+00:00",
       "is_new": false
     },
@@ -1479,7 +1477,7 @@
       "themes": [
         "Quizzes & Treasure Hunt"
       ],
-      "participants": 564,
+      "participants": 593,
       "first_seen": "2026-11-24T13:15:20.064174+00:00",
       "is_new": false
     },
@@ -1487,7 +1485,7 @@
       "source": "unstop",
       "title": "Ooty Hacks",
       "url": "https://unstop.com/hackathons/ooty-hacks-hackhere-1768100",
-      "thumbnail_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b0b20e5af012_organisation_image-n4FCytWDxs789928907Z9b8i4iU6j.png",
+      "thumbnail_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b195b2c9ef45_organisation_image-n4FCytWDxs789928907Z9b8i4iU6j.png",
       "mode": "offline",
       "location": "Ooty, Tamil Nadu",
       "college": null,
@@ -1497,7 +1495,7 @@
       "themes": [
         "Applied AI"
       ],
-      "participants": 1941,
+      "participants": 2097,
       "first_seen": "2026-10-14T08:22:50.250509+00:00",
       "is_new": false
     },
@@ -1552,9 +1550,28 @@
       "themes": [
         "Applied AI"
       ],
-      "participants": 418,
+      "participants": 438,
       "first_seen": "2026-10-06T09:45:22.810061+00:00",
       "is_new": false
+    },
+    {
+      "source": "unstop",
+      "title": "Hackwise: The Hackathon Event | IRIS'27",
+      "url": "https://unstop.com/hackathons/hackwise-the-hackathon-event-iris27-iris-2027-iim-indores-flagship-fest-iim-indore-1844967",
+      "thumbnail_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b140cfb48624_whatsapp_image_2026-11-24_at_06_04_20.jpeg",
+      "mode": "hybrid",
+      "location": "Indore, Madhya Pradesh",
+      "college": null,
+      "organizer": "Indian Institute of Management (IIM), Indore",
+      "deadline": "2026-12-19T23:59:00+05:30",
+      "prize_text": "\u20b960,000",
+      "themes": [
+        "Artificial Intelligence",
+        "AI Engineering"
+      ],
+      "participants": 17,
+      "first_seen": "2026-12-09T15:55:20.660925+00:00",
+      "is_new": true
     },
     {
       "source": "unstop",
@@ -1565,13 +1582,13 @@
       "location": "Raurkela, Odisha",
       "college": null,
       "organizer": "National Institute of Technology (NIT), Rourkela",
-      "deadline": "2026-12-16T10:38:40+05:30",
+      "deadline": "2026-12-20T12:00:40+05:30",
       "prize_text": "\u20b960,000",
       "themes": [
         "Software Development",
         "Quizzes & Treasure Hunt"
       ],
-      "participants": 613,
+      "participants": 831,
       "first_seen": "2026-12-04T03:53:32.500428+00:00",
       "is_new": false
     },
@@ -1589,7 +1606,7 @@
       "themes": [
         "Software Development"
       ],
-      "participants": 1759,
+      "participants": 1842,
       "first_seen": "2026-10-24T07:52:35.508238+00:00",
       "is_new": false
     },
@@ -1609,7 +1626,7 @@
         "E-commerce/Retail",
         "Machine Learning/AI"
       ],
-      "participants": 11,
+      "participants": 14,
       "first_seen": "2026-12-05T11:29:21.886488+00:00",
       "is_new": false
     },
@@ -1627,7 +1644,7 @@
       "themes": [
         "Quizzes & Treasure Hunt"
       ],
-      "participants": 206,
+      "participants": 254,
       "first_seen": "2026-10-20T08:10:13.279811+00:00",
       "is_new": false
     },
@@ -1646,28 +1663,28 @@
         "Security Engineering",
         "Cyber Security"
       ],
-      "participants": 7644,
+      "participants": 7972,
       "first_seen": "2026-11-14T09:48:01.981494+00:00",
       "is_new": false
     },
     {
       "source": "unstop",
-      "title": "VishwaNova 2.0",
+      "title": "VishwaNova 2.0 - National Level Project Hackathon",
       "url": "https://unstop.com/hackathons/vishwanova-20-mit-world-peace-university-pune-maharashtra-1830666",
       "thumbnail_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b12bd11a4ede_logo.png",
-      "mode": "hybrid",
+      "mode": "offline",
       "location": "Pune, Maharashtra",
       "college": null,
       "organizer": "MIT World Peace University, Pune, Maharashtra",
-      "deadline": "2026-12-25T23:59:00+05:30",
+      "deadline": "2026-12-15T23:59:00+05:30",
       "prize_text": "\u20b980,000",
       "themes": [
         "Applied Research",
         "Conferences"
       ],
-      "participants": 10,
+      "participants": 15,
       "first_seen": "2026-12-08T13:55:48.802631+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "unstop",
@@ -1683,7 +1700,7 @@
       "themes": [
         "Quizzes & Treasure Hunt"
       ],
-      "participants": 105,
+      "participants": 147,
       "first_seen": "2026-12-04T03:53:32.500428+00:00",
       "is_new": false
     },
@@ -1702,7 +1719,7 @@
         "Software Development",
         "Frontend Development"
       ],
-      "participants": 1251,
+      "participants": 1314,
       "first_seen": "2026-12-01T20:23:30.726176+00:00",
       "is_new": false
     },
@@ -1721,7 +1738,7 @@
         "Agentic AI Engineer",
         "AI Engineering"
       ],
-      "participants": 2050,
+      "participants": 2364,
       "first_seen": "2026-11-26T11:51:46.694033+00:00",
       "is_new": false
     },
@@ -1740,7 +1757,7 @@
         "Software Development",
         "Quizzes & Treasure Hunt"
       ],
-      "participants": 1060,
+      "participants": 1187,
       "first_seen": "2026-11-23T11:45:41.684785+00:00",
       "is_new": false
     },
@@ -1818,8 +1835,27 @@
       "themes": [
         "Agentic AI Engineer"
       ],
-      "participants": 13,
+      "participants": 29,
       "first_seen": "2026-12-07T12:38:50.025905+00:00",
+      "is_new": false
+    },
+    {
+      "source": "unstop",
+      "title": "VYTRON'26 Hackathon",
+      "url": "https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652",
+      "thumbnail_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6aeb80e76959e_logo.png",
+      "mode": "online",
+      "location": null,
+      "college": null,
+      "organizer": "Droidecks",
+      "deadline": "2026-12-10T00:00:05+05:30",
+      "prize_text": "\u20b9100,000",
+      "themes": [
+        "Software Development",
+        "Others"
+      ],
+      "participants": 1607,
+      "first_seen": "2026-12-06T11:22:06.475100+00:00",
       "is_new": false
     },
     {
@@ -1836,26 +1872,7 @@
       "themes": [
         "Software Development"
       ],
-      "participants": 21,
-      "first_seen": "2026-12-06T11:22:06.475100+00:00",
-      "is_new": false
-    },
-    {
-      "source": "unstop",
-      "title": "VYTRON'26 Hackathon",
-      "url": "https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652",
-      "thumbnail_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6aeb80e76959e_logo.png",
-      "mode": "online",
-      "location": null,
-      "college": null,
-      "organizer": "Droidecks",
-      "deadline": "2026-12-09T00:00:05+05:30",
-      "prize_text": "\u20b9100,000",
-      "themes": [
-        "Software Development",
-        "Others"
-      ],
-      "participants": 1521,
+      "participants": 33,
       "first_seen": "2026-12-06T11:22:06.475100+00:00",
       "is_new": false
     },
@@ -1863,7 +1880,7 @@
       "source": "unstop",
       "title": "Interloop AI Hackathon",
       "url": "https://unstop.com/hackathons/interloop-ai-hackathon-interloop-consulting-1842005",
-      "thumbnail_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b1699d59bcc1_organisation_image-tovRBYnM4A743835547EVjtlg6Mek.png",
+      "thumbnail_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b1939464bd9d_organisation_image-tovRBYnM4A743835547EVjtlg6Mek.png",
       "mode": "offline",
       "location": "Gurgaon, Haryana",
       "college": null,
@@ -1874,7 +1891,7 @@
         "Applied AI",
         "AI Engineering"
       ],
-      "participants": 290,
+      "participants": 369,
       "first_seen": "2026-12-05T11:29:21.886488+00:00",
       "is_new": false
     },
@@ -1893,7 +1910,7 @@
         "Machine Learning Engineering",
         "Applied AI"
       ],
-      "participants": 289,
+      "participants": 354,
       "first_seen": "2026-12-03T01:34:09.465181+00:00",
       "is_new": false
     },
@@ -1912,7 +1929,7 @@
         "Data Analysis",
         "Business Intelligence"
       ],
-      "participants": 1122,
+      "participants": 1287,
       "first_seen": "2026-12-03T01:34:09.465181+00:00",
       "is_new": false
     },
@@ -1931,7 +1948,7 @@
         "Software Development",
         "Quizzes & Treasure Hunt"
       ],
-      "participants": 1732,
+      "participants": 1782,
       "first_seen": "2026-11-19T11:05:54.387244+00:00",
       "is_new": false
     },
@@ -1949,7 +1966,7 @@
       "themes": [
         "Software Development"
       ],
-      "participants": 2969,
+      "participants": 3193,
       "first_seen": "2026-11-17T11:27:52.405091+00:00",
       "is_new": false
     },
@@ -1967,7 +1984,7 @@
       "themes": [
         "Artificial Intelligence"
       ],
-      "participants": 729,
+      "participants": 747,
       "first_seen": "2026-11-06T10:22:04.696023+00:00",
       "is_new": false
     },
@@ -1986,7 +2003,7 @@
         "Software Development",
         "AI Engineering"
       ],
-      "participants": 929,
+      "participants": 1067,
       "first_seen": "2026-11-18T11:04:39.397075+00:00",
       "is_new": false
     },
@@ -2004,7 +2021,7 @@
       "themes": [
         "Software Development"
       ],
-      "participants": 247,
+      "participants": 271,
       "first_seen": "2026-12-03T01:34:09.465181+00:00",
       "is_new": false
     },
@@ -2023,7 +2040,7 @@
         "AI Research",
         "Applied Research"
       ],
-      "participants": 423,
+      "participants": 635,
       "first_seen": "2026-12-05T11:29:21.886488+00:00",
       "is_new": false
     },
@@ -2041,7 +2058,7 @@
       "themes": [
         "Applied AI"
       ],
-      "participants": 484,
+      "participants": 566,
       "first_seen": "2026-11-17T11:27:52.405091+00:00",
       "is_new": false
     },
@@ -2059,9 +2076,28 @@
       "themes": [
         "Software Development"
       ],
-      "participants": 1791,
+      "participants": 1829,
       "first_seen": "2026-10-15T07:59:05.409334+00:00",
       "is_new": false
+    },
+    {
+      "source": "unstop",
+      "title": "Bypass CTF",
+      "url": "https://unstop.com/hackathons/bypass-ctf-army-institute-of-technology-ait-pune-1850647",
+      "thumbnail_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1839b434816_2.png",
+      "mode": "hybrid",
+      "location": "Pune, Maharashtra",
+      "college": null,
+      "organizer": "Army Institute of Technology (AIT), Pune",
+      "deadline": "2026-12-25T00:00:00+05:30",
+      "prize_text": "\u20b9160,000",
+      "themes": [
+        "Cyber Security",
+        "Ethical Hacking"
+      ],
+      "participants": 146,
+      "first_seen": "2026-12-09T15:55:20.660925+00:00",
+      "is_new": true
     },
     {
       "source": "unstop",
@@ -2077,7 +2113,7 @@
       "themes": [
         "Software Development"
       ],
-      "participants": 1859,
+      "participants": 1960,
       "first_seen": "2026-12-01T20:23:30.726176+00:00",
       "is_new": false
     },
@@ -2095,7 +2131,7 @@
       "themes": [
         "AI Engineering"
       ],
-      "participants": 459,
+      "participants": 603,
       "first_seen": "2026-12-06T11:22:06.475100+00:00",
       "is_new": false
     },
@@ -2113,7 +2149,7 @@
       "themes": [
         "Software Development"
       ],
-      "participants": 3691,
+      "participants": 3797,
       "first_seen": "2026-11-11T10:16:22.190781+00:00",
       "is_new": false
     },
@@ -2131,7 +2167,7 @@
       "themes": [
         "Software Development"
       ],
-      "participants": 651,
+      "participants": 711,
       "first_seen": "2026-11-19T11:05:54.387244+00:00",
       "is_new": false
     },
@@ -2150,7 +2186,7 @@
         "Software Development",
         "Quizzes & Treasure Hunt"
       ],
-      "participants": 268,
+      "participants": 315,
       "first_seen": "2026-12-05T11:29:21.886488+00:00",
       "is_new": false
     },
@@ -2168,27 +2204,8 @@
       "themes": [
         "Software Development"
       ],
-      "participants": 1428,
+      "participants": 1464,
       "first_seen": "2026-10-20T08:10:13.279811+00:00",
-      "is_new": false
-    },
-    {
-      "source": "unstop",
-      "title": "Apex CTF",
-      "url": "https://unstop.com/hackathons/apex-ctf-st-vincent-pallotti-college-of-engineering-and-technology-svpcet-nagpur-1820854",
-      "thumbnail_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b00785e33bf5_65245bd9-c4d7-4237-8c2a-50cb7e7d1f0c.jpg",
-      "mode": "online",
-      "location": null,
-      "college": null,
-      "organizer": "St. Vincent Pallotti College of Engineering and Technology (SVPCET), Nagpur",
-      "deadline": "2026-12-09T17:00:00+05:30",
-      "prize_text": "\u20b9500,000",
-      "themes": [
-        "Cyber Security",
-        "Ethical Hacking"
-      ],
-      "participants": 764,
-      "first_seen": "2026-11-23T11:45:41.684785+00:00",
       "is_new": false
     },
     {
@@ -2206,7 +2223,7 @@
         "Agentic AI Engineer",
         "AI Engineering"
       ],
-      "participants": 1748,
+      "participants": 1865,
       "first_seen": "2026-11-14T09:48:01.981494+00:00",
       "is_new": false
     },
@@ -2219,12 +2236,12 @@
       "location": "Delhi, Delhi",
       "college": null,
       "organizer": "Cobuild",
-      "deadline": "2027-01-03T23:59:00+05:30",
+      "deadline": "2027-01-04T18:29:00+05:30",
       "prize_text": "\u20b9600,000",
       "themes": [
         "Software Development"
       ],
-      "participants": 5246,
+      "participants": 5637,
       "first_seen": "2026-10-20T08:10:13.279811+00:00",
       "is_new": false
     },
@@ -2242,7 +2259,7 @@
       "themes": [
         "Software Development"
       ],
-      "participants": 320,
+      "participants": 413,
       "first_seen": "2026-12-03T01:34:09.465181+00:00",
       "is_new": false
     },
@@ -2261,7 +2278,7 @@
         "Software Development",
         "AI Engineering"
       ],
-      "participants": 1102,
+      "participants": 1154,
       "first_seen": "2026-11-08T09:51:21.322423+00:00",
       "is_new": false
     },
@@ -2279,7 +2296,7 @@
       "themes": [
         "Event Management"
       ],
-      "participants": 10302,
+      "participants": 10630,
       "first_seen": "2026-11-03T10:27:01.773249+00:00",
       "is_new": false
     },
@@ -2295,10 +2312,10 @@
       "deadline": "2026-12-15T23:59:00+05:30",
       "prize_text": "\u20b92,000,000",
       "themes": [
-        "Software Development",
-        "Blockchain Development"
+        "Blockchain Development",
+        "Software Development"
       ],
-      "participants": 1152,
+      "participants": 1253,
       "first_seen": "2026-11-12T10:37:55.180863+00:00",
       "is_new": false
     },
@@ -2318,7 +2335,7 @@
         "Machine Learning/AI",
         "Productivity"
       ],
-      "participants": 1604,
+      "participants": 1723,
       "first_seen": "2026-11-12T10:37:55.180863+00:00",
       "is_new": false
     },
@@ -2338,47 +2355,7 @@
         "Machine Learning/AI",
         "Web"
       ],
-      "participants": 1140,
-      "first_seen": "2026-10-06T09:45:22.810061+00:00",
-      "is_new": false
-    },
-    {
-      "source": "devpost",
-      "title": "Build Your First AI App",
-      "url": "https://build-your-first-ai-app.devpost.com/",
-      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/723/285/datas/medium_square.png",
-      "mode": "online",
-      "location": "Online",
-      "college": null,
-      "organizer": "Yasir Insights",
-      "deadline": "2026-12-09T00:00:00",
-      "prize_text": "$0",
-      "themes": [
-        "Education",
-        "Machine Learning/AI",
-        "Web"
-      ],
-      "participants": 1046,
-      "first_seen": "2026-10-28T09:17:08.566061+00:00",
-      "is_new": false
-    },
-    {
-      "source": "devpost",
-      "title": "Syntax Summit",
-      "url": "https://syntax-summit.devpost.com/",
-      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/004/929/208/datas/medium_square.png",
-      "mode": "online",
-      "location": "Online",
-      "college": null,
-      "organizer": "Student Organization",
-      "deadline": "2027-01-14T00:00:00",
-      "prize_text": "$0",
-      "themes": [
-        "DevOps",
-        "Machine Learning/AI",
-        "Robotic Process Automation"
-      ],
-      "participants": 510,
+      "participants": 1147,
       "first_seen": "2026-10-06T09:45:22.810061+00:00",
       "is_new": false
     },
@@ -2398,8 +2375,28 @@
         "Machine Learning/AI",
         "Social Good"
       ],
-      "participants": 507,
+      "participants": 532,
       "first_seen": "2026-11-01T10:02:28.586598+00:00",
+      "is_new": false
+    },
+    {
+      "source": "devpost",
+      "title": "Syntax Summit",
+      "url": "https://syntax-summit.devpost.com/",
+      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/004/929/208/datas/medium_square.png",
+      "mode": "online",
+      "location": "Online",
+      "college": null,
+      "organizer": "Student Organization",
+      "deadline": "2027-01-14T00:00:00",
+      "prize_text": "$0",
+      "themes": [
+        "DevOps",
+        "Machine Learning/AI",
+        "Robotic Process Automation"
+      ],
+      "participants": 515,
+      "first_seen": "2026-10-06T09:45:22.810061+00:00",
       "is_new": false
     },
     {
@@ -2418,7 +2415,7 @@
         "Beginner Friendly",
         "Open Ended"
       ],
-      "participants": 443,
+      "participants": 446,
       "first_seen": "2026-10-06T09:45:22.810061+00:00",
       "is_new": false
     },
@@ -2438,7 +2435,7 @@
         "Web",
         "Beginner Friendly"
       ],
-      "participants": 339,
+      "participants": 356,
       "first_seen": "2026-11-15T10:22:25.573096+00:00",
       "is_new": false
     },
@@ -2458,7 +2455,7 @@
         "Open Ended",
         "Social Good"
       ],
-      "participants": 327,
+      "participants": 341,
       "first_seen": "2026-11-10T10:45:27.219846+00:00",
       "is_new": false
     },
@@ -2478,7 +2475,7 @@
         "Education",
         "Machine Learning/AI"
       ],
-      "participants": 309,
+      "participants": 320,
       "first_seen": "2026-10-31T09:15:54.410574+00:00",
       "is_new": false
     },
@@ -2497,7 +2494,7 @@
         "Beginner Friendly",
         "Quantum"
       ],
-      "participants": 297,
+      "participants": 305,
       "first_seen": "2026-11-25T12:04:54.748675+00:00",
       "is_new": false
     },
@@ -2517,29 +2514,9 @@
         "Beginner Friendly",
         "Low/No Code"
       ],
-      "participants": 276,
+      "participants": 289,
       "first_seen": "2026-11-16T10:36:52.970312+00:00",
       "is_new": false
-    },
-    {
-      "source": "devpost",
-      "title": "Creators AI Winter Challenge",
-      "url": "https://creators-ai-winter-challenge.devpost.com/",
-      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/966/592/datas/medium_square.png",
-      "mode": "online",
-      "location": "Online",
-      "college": null,
-      "organizer": "Creators AI",
-      "deadline": "2026-12-09T00:00:00",
-      "prize_text": "$0",
-      "themes": [
-        "Enterprise",
-        "Fintech",
-        "Productivity"
-      ],
-      "participants": 256,
-      "first_seen": "2026-12-08T13:55:48.802631+00:00",
-      "is_new": true
     },
     {
       "source": "devpost",
@@ -2557,7 +2534,7 @@
         "Beginner Friendly",
         "Education"
       ],
-      "participants": 179,
+      "participants": 183,
       "first_seen": "2026-11-29T11:28:04.213063+00:00",
       "is_new": false
     },
@@ -2577,7 +2554,7 @@
         "Beginner Friendly",
         "Design"
       ],
-      "participants": 156,
+      "participants": 162,
       "first_seen": "2026-12-01T20:23:30.726176+00:00",
       "is_new": false
     },
@@ -2597,7 +2574,7 @@
         "Design",
         "Education"
       ],
-      "participants": 146,
+      "participants": 148,
       "first_seen": "2026-12-01T20:23:30.726176+00:00",
       "is_new": false
     },
@@ -2616,7 +2593,7 @@
         "Databases",
         "Design"
       ],
-      "participants": 142,
+      "participants": 144,
       "first_seen": "2026-12-05T11:29:21.886488+00:00",
       "is_new": false
     },
@@ -2636,7 +2613,7 @@
         "Beginner Friendly",
         "Education"
       ],
-      "participants": 136,
+      "participants": 138,
       "first_seen": "2026-12-05T11:29:21.886488+00:00",
       "is_new": false
     },
@@ -2656,7 +2633,7 @@
         "COVID-19",
         "Education"
       ],
-      "participants": 130,
+      "participants": 131,
       "first_seen": "2026-12-05T11:29:21.886488+00:00",
       "is_new": false
     },
@@ -2676,7 +2653,7 @@
         "Low/No Code",
         "Productivity"
       ],
-      "participants": 81,
+      "participants": 99,
       "first_seen": "2026-12-03T01:34:09.465181+00:00",
       "is_new": false
     },
@@ -2695,7 +2672,7 @@
         "Beginner Friendly",
         "Open Ended"
       ],
-      "participants": 81,
+      "participants": 88,
       "first_seen": "2026-11-09T10:52:46.688746+00:00",
       "is_new": false
     },
@@ -2715,7 +2692,7 @@
         "Cybersecurity",
         "Education"
       ],
-      "participants": 67,
+      "participants": 74,
       "first_seen": "2026-10-14T08:22:50.250509+00:00",
       "is_new": false
     },
@@ -2735,7 +2712,7 @@
         "Education",
         "Social Good"
       ],
-      "participants": 55,
+      "participants": 57,
       "first_seen": "2026-11-16T10:36:52.970312+00:00",
       "is_new": false
     },
@@ -2755,7 +2732,7 @@
         "Low/No Code",
         "Open Ended"
       ],
-      "participants": 49,
+      "participants": 56,
       "first_seen": "2026-11-30T12:54:38.585538+00:00",
       "is_new": false
     },
@@ -2775,7 +2752,7 @@
         "Health",
         "Open Ended"
       ],
-      "participants": 42,
+      "participants": 43,
       "first_seen": "2026-11-05T10:19:00.955043+00:00",
       "is_new": false
     },
@@ -2813,7 +2790,7 @@
         "Open Ended",
         "Productivity"
       ],
-      "participants": 28,
+      "participants": 34,
       "first_seen": "2026-12-05T11:29:21.886488+00:00",
       "is_new": false
     },
@@ -2833,7 +2810,7 @@
         "Low/No Code",
         "Open Ended"
       ],
-      "participants": 10,
+      "participants": 12,
       "first_seen": "2026-12-01T20:23:30.726176+00:00",
       "is_new": false
     },
@@ -2853,28 +2830,8 @@
         "Machine Learning/AI",
         "Low/No Code"
       ],
-      "participants": 4,
+      "participants": 5,
       "first_seen": "2026-12-04T03:53:32.500428+00:00",
-      "is_new": false
-    },
-    {
-      "source": "devpost",
-      "title": "Circuitbreak 2026: Software Hackathon",
-      "url": "https://circuitbreak-2026.devpost.com/",
-      "thumbnail_url": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif",
-      "mode": "offline",
-      "location": "Gear Innovative International School",
-      "college": null,
-      "organizer": "GEAR Club",
-      "deadline": null,
-      "prize_text": "$0",
-      "themes": [
-        "Open Ended",
-        "Cybersecurity",
-        "Education"
-      ],
-      "participants": 2,
-      "first_seen": "2026-11-30T12:54:38.585538+00:00",
       "is_new": false
     },
     {
@@ -2909,7 +2866,7 @@
       "themes": [
         "Open Ended"
       ],
-      "participants": 232,
+      "participants": 260,
       "first_seen": "2026-11-12T10:37:55.180863+00:00",
       "is_new": false
     },
@@ -2929,28 +2886,8 @@
         "Machine Learning/AI",
         "Productivity"
       ],
-      "participants": 136,
+      "participants": 138,
       "first_seen": "2026-11-17T11:27:52.405091+00:00",
-      "is_new": false
-    },
-    {
-      "source": "devpost",
-      "title": "Global FinTech Innovation Challenge 2026",
-      "url": "https://global-fintech-2026.devpost.com/",
-      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/053/879/datas/medium_square.png",
-      "mode": "online",
-      "location": "Online",
-      "college": null,
-      "organizer": "GlobalInnovationLeague",
-      "deadline": null,
-      "prize_text": "$0",
-      "themes": [
-        "Beginner Friendly",
-        "Fintech",
-        "Machine Learning/AI"
-      ],
-      "participants": 68,
-      "first_seen": "2026-12-06T11:22:06.475100+00:00",
       "is_new": false
     },
     {
@@ -2969,8 +2906,28 @@
         "Machine Learning/AI",
         "Productivity"
       ],
-      "participants": 67,
+      "participants": 75,
       "first_seen": "2026-11-22T10:41:06.197987+00:00",
+      "is_new": false
+    },
+    {
+      "source": "devpost",
+      "title": "Global FinTech Innovation Challenge 2026",
+      "url": "https://global-fintech-2026.devpost.com/",
+      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/053/879/datas/medium_square.png",
+      "mode": "online",
+      "location": "Online",
+      "college": null,
+      "organizer": "GlobalInnovationLeague",
+      "deadline": null,
+      "prize_text": "$0",
+      "themes": [
+        "Beginner Friendly",
+        "Fintech",
+        "Machine Learning/AI"
+      ],
+      "participants": 73,
+      "first_seen": "2026-12-06T11:22:06.475100+00:00",
       "is_new": false
     },
     {
@@ -2989,8 +2946,28 @@
         "Open Ended",
         "Social Good"
       ],
-      "participants": 50,
+      "participants": 51,
       "first_seen": "2026-10-06T09:45:22.810061+00:00",
+      "is_new": false
+    },
+    {
+      "source": "devpost",
+      "title": "CodeTheCure Winter Hackathon: Advancing the Future of Oncology",
+      "url": "https://codethecure-winter-hackathon.devpost.com/",
+      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/968/264/datas/medium_square.png",
+      "mode": "online",
+      "location": "Online",
+      "college": null,
+      "organizer": "CodeTheCure",
+      "deadline": "2027-01-06T00:00:00",
+      "prize_text": "$0",
+      "themes": [
+        "Education",
+        "Health",
+        "Beginner Friendly"
+      ],
+      "participants": 47,
+      "first_seen": "2026-11-20T10:53:35.480443+00:00",
       "is_new": false
     },
     {
@@ -3009,7 +2986,7 @@
         "Cybersecurity",
         "Design"
       ],
-      "participants": 41,
+      "participants": 43,
       "first_seen": "2026-10-30T09:34:57.636977+00:00",
       "is_new": false
     },
@@ -3049,7 +3026,7 @@
         "Health",
         "Beginner Friendly"
       ],
-      "participants": 24,
+      "participants": 26,
       "first_seen": "2026-10-19T08:27:58.540165+00:00",
       "is_new": false
     },
@@ -3075,22 +3052,22 @@
     },
     {
       "source": "devpost",
-      "title": "CrackleHacks",
-      "url": "https://cracklehacks.devpost.com/",
-      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/001/987/datas/medium_square.png",
-      "mode": "online",
-      "location": "Online",
+      "title": "DragonHacks 2027: Fire and Ice",
+      "url": "https://dragonhacks-2027.devpost.com/",
+      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/060/456/datas/medium_square.png",
+      "mode": "offline",
+      "location": "Bossone Research Ctr - Drexel University",
       "college": null,
-      "organizer": "Hyperlattice",
+      "organizer": "Drexel IEEE",
       "deadline": null,
       "prize_text": "$0",
       "themes": [
-        "Education",
-        "Gaming",
-        "Web"
+        "Beginner Friendly",
+        "IoT",
+        "Machine Learning/AI"
       ],
-      "participants": 21,
-      "first_seen": "2026-11-26T11:51:46.694033+00:00",
+      "participants": 19,
+      "first_seen": "2026-12-03T01:34:09.465181+00:00",
       "is_new": false
     },
     {
@@ -3111,26 +3088,6 @@
       ],
       "participants": 18,
       "first_seen": "2026-10-06T09:45:22.810061+00:00",
-      "is_new": false
-    },
-    {
-      "source": "devpost",
-      "title": "DragonHacks 2027: Fire and Ice",
-      "url": "https://dragonhacks-2027.devpost.com/",
-      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/060/456/datas/medium_square.png",
-      "mode": "offline",
-      "location": "Bossone Research Ctr - Drexel University",
-      "college": null,
-      "organizer": "Drexel IEEE",
-      "deadline": null,
-      "prize_text": "$0",
-      "themes": [
-        "Beginner Friendly",
-        "IoT",
-        "Machine Learning/AI"
-      ],
-      "participants": 17,
-      "first_seen": "2026-12-03T01:34:09.465181+00:00",
       "is_new": false
     },
     {
@@ -3188,7 +3145,7 @@
         "Beginner Friendly",
         "Social Good"
       ],
-      "participants": 11,
+      "participants": 12,
       "first_seen": "2026-11-19T11:05:54.387244+00:00",
       "is_new": false
     },
@@ -3273,6 +3230,26 @@
     },
     {
       "source": "devpost",
+      "title": "Columbia DevFest 2027",
+      "url": "https://columbia-devfest-2027.devpost.com/",
+      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/058/694/datas/medium_square.png",
+      "mode": "offline",
+      "location": "Columbia University",
+      "college": null,
+      "organizer": "Application Development Initiative (ADI)",
+      "deadline": null,
+      "prize_text": "$0",
+      "themes": [
+        "Beginner Friendly",
+        "Machine Learning/AI",
+        "Productivity"
+      ],
+      "participants": 6,
+      "first_seen": "2026-12-01T20:23:30.726176+00:00",
+      "is_new": false
+    },
+    {
+      "source": "devpost",
       "title": ".devHacks 2027",
       "url": "https://devhacks-2027.devpost.com/",
       "thumbnail_url": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif",
@@ -3332,22 +3309,22 @@
     },
     {
       "source": "devpost",
-      "title": "Columbia DevFest 2027",
-      "url": "https://columbia-devfest-2027.devpost.com/",
-      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/058/694/datas/medium_square.png",
-      "mode": "offline",
-      "location": "Columbia University",
+      "title": "AI in Finance: Investing & Financial Decisions",
+      "url": "https://ai-in-finance-investing.devpost.com/",
+      "thumbnail_url": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif",
+      "mode": "online",
+      "location": "Online",
       "college": null,
-      "organizer": "Application Development Initiative (ADI)",
-      "deadline": null,
+      "organizer": "Open Health AI Collective",
+      "deadline": "2027-01-10T00:00:00",
       "prize_text": "$0",
       "themes": [
         "Beginner Friendly",
-        "Machine Learning/AI",
-        "Productivity"
+        "Fintech",
+        "Machine Learning/AI"
       ],
       "participants": 5,
-      "first_seen": "2026-12-01T20:23:30.726176+00:00",
+      "first_seen": "2026-12-08T13:55:48.802631+00:00",
       "is_new": false
     },
     {
@@ -3406,8 +3383,47 @@
         "Machine Learning/AI",
         "Open Ended"
       ],
-      "participants": 3,
+      "participants": 4,
       "first_seen": "2026-12-01T20:23:30.726176+00:00",
+      "is_new": false
+    },
+    {
+      "source": "devpost",
+      "title": "Steel City Codes Healthcare Hackathon",
+      "url": "https://scc-healthcare-hackathon.devpost.com/",
+      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/037/439/datas/medium_square.png",
+      "mode": "online",
+      "location": "Online",
+      "college": null,
+      "organizer": "Steel City Codes",
+      "deadline": null,
+      "prize_text": "$0",
+      "themes": [
+        "Beginner Friendly",
+        "Health",
+        "Machine Learning/AI"
+      ],
+      "participants": 3,
+      "first_seen": "2026-11-24T13:15:20.064174+00:00",
+      "is_new": false
+    },
+    {
+      "source": "devpost",
+      "title": "BisonHacks 2027",
+      "url": "https://bisonhacks-2027.devpost.com/",
+      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/942/393/datas/medium_square.png",
+      "mode": "offline",
+      "location": "Howard University School of Business",
+      "college": null,
+      "organizer": "Howard University",
+      "deadline": null,
+      "prize_text": "$0",
+      "themes": [
+        "Beginner Friendly",
+        "Social Good"
+      ],
+      "participants": 3,
+      "first_seen": "2026-11-18T11:04:39.397075+00:00",
       "is_new": false
     },
     {
@@ -3469,46 +3485,6 @@
     },
     {
       "source": "devpost",
-      "title": "AI in Finance: Investing & Financial Decisions",
-      "url": "https://ai-in-finance-investing.devpost.com/",
-      "thumbnail_url": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif",
-      "mode": "online",
-      "location": "Online",
-      "college": null,
-      "organizer": "Open Health AI Collective",
-      "deadline": "2027-01-10T00:00:00",
-      "prize_text": "$0",
-      "themes": [
-        "Beginner Friendly",
-        "Fintech",
-        "Machine Learning/AI"
-      ],
-      "participants": 2,
-      "first_seen": "2026-12-08T13:55:48.802631+00:00",
-      "is_new": true
-    },
-    {
-      "source": "devpost",
-      "title": "Steel City Codes Healthcare Hackathon",
-      "url": "https://scc-healthcare-hackathon.devpost.com/",
-      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/037/439/datas/medium_square.png",
-      "mode": "online",
-      "location": "Online",
-      "college": null,
-      "organizer": "Steel City Codes",
-      "deadline": null,
-      "prize_text": "$0",
-      "themes": [
-        "Beginner Friendly",
-        "Health",
-        "Machine Learning/AI"
-      ],
-      "participants": 2,
-      "first_seen": "2026-11-24T13:15:20.064174+00:00",
-      "is_new": false
-    },
-    {
-      "source": "devpost",
       "title": "HackVA",
       "url": "https://hackva27.devpost.com/",
       "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/943/229/datas/medium_square.png",
@@ -3523,25 +3499,6 @@
       ],
       "participants": 2,
       "first_seen": "2026-11-11T10:16:22.190781+00:00",
-      "is_new": false
-    },
-    {
-      "source": "devpost",
-      "title": "BisonHacks 2027",
-      "url": "https://bisonhacks-2027.devpost.com/",
-      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/942/393/datas/medium_square.png",
-      "mode": "offline",
-      "location": "Howard University School of Business",
-      "college": null,
-      "organizer": "Howard University",
-      "deadline": null,
-      "prize_text": "$0",
-      "themes": [
-        "Beginner Friendly",
-        "Social Good"
-      ],
-      "participants": 2,
-      "first_seen": "2026-11-18T11:04:39.397075+00:00",
       "is_new": false
     },
     {
@@ -3646,6 +3603,26 @@
     },
     {
       "source": "devpost",
+      "title": "Innovation AI",
+      "url": "https://innovation-ai.devpost.com/",
+      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/138/063/datas/medium_square.png",
+      "mode": "online",
+      "location": "Online",
+      "college": null,
+      "organizer": "Butt Networks",
+      "deadline": null,
+      "prize_text": "$0",
+      "themes": [
+        "Beginner Friendly",
+        "Mobile",
+        "Web"
+      ],
+      "participants": 1,
+      "first_seen": "2026-12-09T15:55:20.660925+00:00",
+      "is_new": true
+    },
+    {
+      "source": "devpost",
       "title": "HackUNCP 2027",
       "url": "https://hackuncp-2027.devpost.com/",
       "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/994/632/datas/medium_square.png",
@@ -3720,7 +3697,7 @@
       ],
       "participants": 0,
       "first_seen": "2026-12-08T13:55:48.802631+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "devpost",
@@ -3798,8 +3775,26 @@
         "Education",
         "Health"
       ],
-      "participants": 44,
+      "participants": 64,
       "first_seen": "2026-12-04T03:53:32.500428+00:00",
+      "is_new": false
+    },
+    {
+      "source": "devpost",
+      "title": "TechArenaX Vibe Coding Challenge \u2014 Season 01",
+      "url": "https://techarenax-vcc-s01.devpost.com/",
+      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/007/225/datas/medium_square.png",
+      "mode": "online",
+      "location": "Online",
+      "college": null,
+      "organizer": "TecharenaX",
+      "deadline": null,
+      "prize_text": "$50",
+      "themes": [
+        "Beginner Friendly"
+      ],
+      "participants": 104,
+      "first_seen": "2026-11-27T11:44:13.717157+00:00",
       "is_new": false
     },
     {
@@ -3818,26 +3813,8 @@
         "Design",
         "Music/Art"
       ],
-      "participants": 71,
+      "participants": 74,
       "first_seen": "2026-11-23T11:45:41.684785+00:00",
-      "is_new": false
-    },
-    {
-      "source": "devpost",
-      "title": "TechArenaX Vibe Coding Challenge \u2014 Season 01",
-      "url": "https://techarenax-vcc-s01.devpost.com/",
-      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/007/225/datas/medium_square.png",
-      "mode": "online",
-      "location": "Online",
-      "college": null,
-      "organizer": "TecharenaX",
-      "deadline": null,
-      "prize_text": "$50",
-      "themes": [
-        "Beginner Friendly"
-      ],
-      "participants": 69,
-      "first_seen": "2026-11-27T11:44:13.717157+00:00",
       "is_new": false
     },
     {
@@ -3856,7 +3833,7 @@
         "Beginner Friendly",
         "Social Good"
       ],
-      "participants": 224,
+      "participants": 241,
       "first_seen": "2026-11-28T11:19:45.833919+00:00",
       "is_new": false
     },
@@ -3876,8 +3853,28 @@
         "Web",
         "Enterprise"
       ],
-      "participants": 32,
+      "participants": 33,
       "first_seen": "2026-10-12T10:11:40.519066+00:00",
+      "is_new": false
+    },
+    {
+      "source": "devpost",
+      "title": "AI Sprouts Winter Hackathon",
+      "url": "https://ai-sprouts-winter-hackathon.devpost.com/",
+      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/032/433/datas/medium_square.jpg",
+      "mode": "online",
+      "location": "Online",
+      "college": null,
+      "organizer": "AI Sprouts",
+      "deadline": null,
+      "prize_text": "$100",
+      "themes": [
+        "Beginner Friendly",
+        "Machine Learning/AI",
+        "Web"
+      ],
+      "participants": 22,
+      "first_seen": "2026-12-08T13:55:48.802631+00:00",
       "is_new": false
     },
     {
@@ -3896,7 +3893,7 @@
         "Databases",
         "Machine Learning/AI"
       ],
-      "participants": 20,
+      "participants": 21,
       "first_seen": "2026-11-17T11:27:52.405091+00:00",
       "is_new": false
     },
@@ -3916,29 +3913,9 @@
         "Open Ended",
         "Beginner Friendly"
       ],
-      "participants": 17,
+      "participants": 20,
       "first_seen": "2026-10-06T09:45:22.810061+00:00",
       "is_new": false
-    },
-    {
-      "source": "devpost",
-      "title": "AI Sprouts Winter Hackathon",
-      "url": "https://ai-sprouts-winter-hackathon.devpost.com/",
-      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/032/433/datas/medium_square.jpg",
-      "mode": "online",
-      "location": "Online",
-      "college": null,
-      "organizer": "AI Sprouts",
-      "deadline": null,
-      "prize_text": "$100",
-      "themes": [
-        "Beginner Friendly",
-        "Machine Learning/AI",
-        "Web"
-      ],
-      "participants": 16,
-      "first_seen": "2026-12-08T13:55:48.802631+00:00",
-      "is_new": true
     },
     {
       "source": "devpost",
@@ -3955,7 +3932,7 @@
         "Beginner Friendly",
         "Social Good"
       ],
-      "participants": 386,
+      "participants": 397,
       "first_seen": "2026-10-19T08:27:58.540165+00:00",
       "is_new": false
     },
@@ -3975,7 +3952,7 @@
         "Machine Learning/AI",
         "Open Ended"
       ],
-      "participants": 578,
+      "participants": 627,
       "first_seen": "2026-11-04T10:25:34.025466+00:00",
       "is_new": false
     },
@@ -3994,7 +3971,7 @@
         "Communication",
         "Databases"
       ],
-      "participants": 157,
+      "participants": 159,
       "first_seen": "2026-10-06T09:45:22.810061+00:00",
       "is_new": false
     },
@@ -4014,7 +3991,7 @@
         "Education",
         "Social Good"
       ],
-      "participants": 420,
+      "participants": 429,
       "first_seen": "2026-10-18T07:45:45.782337+00:00",
       "is_new": false
     },
@@ -4079,26 +4056,6 @@
     },
     {
       "source": "devpost",
-      "title": "SafeSpace Hacks - Judges Needed",
-      "url": "https://safespace-hacks.devpost.com/",
-      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/602/787/datas/medium_square.png",
-      "mode": "online",
-      "location": "Online",
-      "college": null,
-      "organizer": "SafeSpace",
-      "deadline": "2026-12-09T00:00:00",
-      "prize_text": "$280",
-      "themes": [
-        "Beginner Friendly",
-        "Cybersecurity",
-        "Social Good"
-      ],
-      "participants": 665,
-      "first_seen": "2026-10-18T07:45:45.782337+00:00",
-      "is_new": false
-    },
-    {
-      "source": "devpost",
       "title": "H.A.R.D. Hack 2027",
       "url": "https://h-a-r-d-hack-2027.devpost.com/",
       "thumbnail_url": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif",
@@ -4139,6 +4096,26 @@
     },
     {
       "source": "devpost",
+      "title": "CrackleHacks",
+      "url": "https://cracklehacks.devpost.com/",
+      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/001/987/datas/medium_square.png",
+      "mode": "online",
+      "location": "Online",
+      "college": null,
+      "organizer": "Hyperlattice",
+      "deadline": null,
+      "prize_text": "$335",
+      "themes": [
+        "Education",
+        "Gaming",
+        "Web"
+      ],
+      "participants": 23,
+      "first_seen": "2026-11-26T11:51:46.694033+00:00",
+      "is_new": false
+    },
+    {
+      "source": "devpost",
       "title": "Tech to Treasure Hackathon",
       "url": "https://techtotreasure.devpost.com/",
       "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/004/303/066/datas/medium_square.png",
@@ -4173,9 +4150,29 @@
         "Beginner Friendly",
         "Low/No Code"
       ],
-      "participants": 480,
+      "participants": 507,
       "first_seen": "2026-11-09T10:52:46.688746+00:00",
       "is_new": false
+    },
+    {
+      "source": "devpost",
+      "title": "ConstructEd 2026",
+      "url": "https://constructed-2026.devpost.com/",
+      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/116/897/datas/medium_square.png",
+      "mode": "online",
+      "location": "Online",
+      "college": null,
+      "organizer": "LeapOn",
+      "deadline": null,
+      "prize_text": "$500",
+      "themes": [
+        "Education",
+        "Machine Learning/AI",
+        "Open Ended"
+      ],
+      "participants": 42,
+      "first_seen": "2026-12-09T15:55:20.660925+00:00",
+      "is_new": true
     },
     {
       "source": "devpost",
@@ -4212,7 +4209,7 @@
         "Education",
         "Social Good"
       ],
-      "participants": 107,
+      "participants": 115,
       "first_seen": "2026-10-26T08:29:50.490397+00:00",
       "is_new": false
     },
@@ -4230,8 +4227,26 @@
       "themes": [
         "Investment Research"
       ],
-      "participants": 152,
+      "participants": 161,
       "first_seen": "2026-11-21T10:37:46.845671+00:00",
+      "is_new": false
+    },
+    {
+      "source": "devpost",
+      "title": "CSAI RESEARCH | WINTER 26",
+      "url": "https://csai-research-winter-26.devpost.com/",
+      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/131/548/datas/medium_square.png",
+      "mode": "online",
+      "location": "Online",
+      "college": null,
+      "organizer": "Cal Poly San Luis Obispo",
+      "deadline": null,
+      "prize_text": "$1,000",
+      "themes": [
+        "Machine Learning/AI"
+      ],
+      "participants": 6,
+      "first_seen": "2026-12-08T13:55:48.802631+00:00",
       "is_new": false
     },
     {
@@ -4274,24 +4289,6 @@
     },
     {
       "source": "devpost",
-      "title": "CSAI RESEARCH | WINTER 26",
-      "url": "https://csai-research-winter-26.devpost.com/",
-      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/131/548/datas/medium_square.png",
-      "mode": "online",
-      "location": "Online",
-      "college": null,
-      "organizer": "Cal Poly San Luis Obispo",
-      "deadline": null,
-      "prize_text": "$1,000",
-      "themes": [
-        "Machine Learning/AI"
-      ],
-      "participants": 2,
-      "first_seen": "2026-12-08T13:55:48.802631+00:00",
-      "is_new": true
-    },
-    {
-      "source": "devpost",
       "title": "GenHacks",
       "url": "https://genhacks-open.devpost.com/",
       "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/989/370/datas/medium_square.png",
@@ -4306,7 +4303,7 @@
         "IoT",
         "Machine Learning/AI"
       ],
-      "participants": 1240,
+      "participants": 1289,
       "first_seen": "2026-11-01T10:02:28.586598+00:00",
       "is_new": false
     },
@@ -4326,27 +4323,8 @@
         "Open Ended",
         "Social Good"
       ],
-      "participants": 32,
+      "participants": 36,
       "first_seen": "2026-11-23T11:45:41.684785+00:00",
-      "is_new": false
-    },
-    {
-      "source": "devpost",
-      "title": "HackRift 2026",
-      "url": "https://hackrift-2026-online.devpost.com/",
-      "thumbnail_url": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif",
-      "mode": "online",
-      "location": "Online",
-      "college": null,
-      "organizer": "Singapore Institute of Technology",
-      "deadline": null,
-      "prize_text": "$1,750",
-      "themes": [
-        "Machine Learning/AI",
-        "Social Good"
-      ],
-      "participants": 11,
-      "first_seen": "2026-12-07T12:38:50.025905+00:00",
       "is_new": false
     },
     {
@@ -4385,7 +4363,7 @@
         "Fintech",
         "Machine Learning/AI"
       ],
-      "participants": 9,
+      "participants": 10,
       "first_seen": "2026-12-03T01:34:09.465181+00:00",
       "is_new": false
     },
@@ -4405,7 +4383,7 @@
         "Open Ended",
         "Web"
       ],
-      "participants": 8,
+      "participants": 9,
       "first_seen": "2026-10-22T08:17:13.806980+00:00",
       "is_new": false
     },
@@ -4424,7 +4402,7 @@
         "Beginner Friendly",
         "Machine Learning/AI"
       ],
-      "participants": 112,
+      "participants": 123,
       "first_seen": "2026-11-21T10:37:46.845671+00:00",
       "is_new": false
     },
@@ -4444,7 +4422,7 @@
         "Beginner Friendly",
         "Social Good"
       ],
-      "participants": 241,
+      "participants": 243,
       "first_seen": "2026-10-28T09:17:08.566061+00:00",
       "is_new": false
     },
@@ -4464,7 +4442,7 @@
         "Beginner Friendly",
         "Productivity"
       ],
-      "participants": 294,
+      "participants": 331,
       "first_seen": "2026-11-09T10:52:46.688746+00:00",
       "is_new": false
     },
@@ -4522,7 +4500,7 @@
         "Open Ended",
         "Machine Learning/AI"
       ],
-      "participants": 1272,
+      "participants": 1295,
       "first_seen": "2026-11-05T10:19:00.955043+00:00",
       "is_new": false
     },
@@ -4542,7 +4520,7 @@
         "Beginner Friendly",
         "Machine Learning/AI"
       ],
-      "participants": 171,
+      "participants": 214,
       "first_seen": "2026-11-24T13:15:20.064174+00:00",
       "is_new": false
     },
@@ -4562,7 +4540,7 @@
         "Open Ended",
         "Productivity"
       ],
-      "participants": 141,
+      "participants": 151,
       "first_seen": "2026-10-06T09:45:22.810061+00:00",
       "is_new": false
     },
@@ -4582,7 +4560,7 @@
         "IoT",
         "Robotic Process Automation"
       ],
-      "participants": 68,
+      "participants": 69,
       "first_seen": "2026-10-06T09:45:22.810061+00:00",
       "is_new": false
     },
@@ -4602,7 +4580,7 @@
         "Open Ended",
         "Robotic Process Automation"
       ],
-      "participants": 12,
+      "participants": 13,
       "first_seen": "2026-10-31T09:15:54.410574+00:00",
       "is_new": false
     },
@@ -4622,7 +4600,7 @@
         "Machine Learning/AI",
         "Open Ended"
       ],
-      "participants": 2014,
+      "participants": 2070,
       "first_seen": "2026-10-06T09:45:22.810061+00:00",
       "is_new": false
     },
@@ -4662,7 +4640,7 @@
         "Web",
         "Social Good"
       ],
-      "participants": 4512,
+      "participants": 4870,
       "first_seen": "2026-11-12T10:37:55.180863+00:00",
       "is_new": false
     },
@@ -4682,7 +4660,7 @@
         "Databases",
         "DevOps"
       ],
-      "participants": 291,
+      "participants": 293,
       "first_seen": "2026-10-06T09:45:22.810061+00:00",
       "is_new": false
     },
@@ -4700,7 +4678,7 @@
       "themes": [
         "Machine Learning/AI"
       ],
-      "participants": 123,
+      "participants": 131,
       "first_seen": "2026-11-23T11:45:41.684785+00:00",
       "is_new": false
     },
@@ -4759,7 +4737,7 @@
         "Machine Learning/AI",
         "Social Good"
       ],
-      "participants": 101,
+      "participants": 107,
       "first_seen": "2026-12-05T11:29:21.886488+00:00",
       "is_new": false
     },
@@ -4779,7 +4757,7 @@
         "IoT",
         "Machine Learning/AI"
       ],
-      "participants": 591,
+      "participants": 609,
       "first_seen": "2026-10-06T09:45:22.810061+00:00",
       "is_new": false
     },
@@ -4799,7 +4777,7 @@
         "Enterprise",
         "Machine Learning/AI"
       ],
-      "participants": 58,
+      "participants": 60,
       "first_seen": "2026-10-14T08:22:50.250509+00:00",
       "is_new": false
     },
@@ -4819,7 +4797,7 @@
         "Low/No Code",
         "Machine Learning/AI"
       ],
-      "participants": 25,
+      "participants": 27,
       "first_seen": "2026-11-11T10:16:22.190781+00:00",
       "is_new": false
     },
@@ -4839,7 +4817,7 @@
         "Open Ended",
         "Web"
       ],
-      "participants": 639,
+      "participants": 677,
       "first_seen": "2026-11-25T12:04:54.748675+00:00",
       "is_new": false
     },
@@ -4859,7 +4837,7 @@
         "Machine Learning/AI",
         "Social Good"
       ],
-      "participants": 234,
+      "participants": 244,
       "first_seen": "2026-10-06T09:45:22.810061+00:00",
       "is_new": false
     },
@@ -4879,7 +4857,7 @@
         "Gaming",
         "Machine Learning/AI"
       ],
-      "participants": 2579,
+      "participants": 2712,
       "first_seen": "2026-11-18T11:04:39.397075+00:00",
       "is_new": false
     },
@@ -4899,7 +4877,7 @@
         "Machine Learning/AI",
         "Social Good"
       ],
-      "participants": 193,
+      "participants": 262,
       "first_seen": "2026-12-05T11:29:21.886488+00:00",
       "is_new": false
     },
@@ -4919,28 +4897,8 @@
         "Communication",
         "Voice skills"
       ],
-      "participants": 2356,
+      "participants": 2725,
       "first_seen": "2026-12-01T20:23:30.726176+00:00",
-      "is_new": false
-    },
-    {
-      "source": "devpost",
-      "title": "FrostByte",
-      "url": "https://frost-byte.devpost.com/",
-      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/068/717/datas/medium_square.png",
-      "mode": "online",
-      "location": "Online",
-      "college": null,
-      "organizer": "FrostByte",
-      "deadline": null,
-      "prize_text": "$35,025",
-      "themes": [
-        "Health",
-        "Machine Learning/AI",
-        "Beginner Friendly"
-      ],
-      "participants": 19,
-      "first_seen": "2026-12-04T03:53:32.500428+00:00",
       "is_new": false
     },
     {
@@ -4959,8 +4917,28 @@
         "Enterprise",
         "Productivity"
       ],
-      "participants": 23,
+      "participants": 26,
       "first_seen": "2026-12-08T13:55:48.802631+00:00",
+      "is_new": false
+    },
+    {
+      "source": "devpost",
+      "title": "UGREEN Hackathon 2026 on AI NAS",
+      "url": "https://ugreenhackathon.devpost.com/",
+      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/624/690/datas/medium_square.png",
+      "mode": "online",
+      "location": "Online",
+      "college": null,
+      "organizer": "UGREEN",
+      "deadline": "2026-12-16T00:00:00",
+      "prize_text": "$46,000",
+      "themes": [
+        "Lifehacks",
+        "Machine Learning/AI",
+        "Productivity"
+      ],
+      "participants": 2818,
+      "first_seen": "2026-12-09T15:55:20.660925+00:00",
       "is_new": true
     },
     {
@@ -4979,7 +4957,7 @@
         "Machine Learning/AI",
         "Open Ended"
       ],
-      "participants": 4146,
+      "participants": 4327,
       "first_seen": "2026-11-03T10:27:01.773249+00:00",
       "is_new": false
     },
@@ -4987,7 +4965,7 @@
       "source": "devpost",
       "title": "Build with AI - PICO Space Program",
       "url": "https://pico-space-program.devpost.com/",
-      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/078/934/datas/medium_square.png",
+      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/142/419/datas/medium_square.png",
       "mode": "online",
       "location": "Online",
       "college": null,
@@ -4999,8 +4977,28 @@
         "Machine Learning/AI",
         "Web"
       ],
-      "participants": 822,
+      "participants": 868,
       "first_seen": "2026-11-18T11:04:39.397075+00:00",
+      "is_new": false
+    },
+    {
+      "source": "devpost",
+      "title": "FrostByte",
+      "url": "https://frost-byte.devpost.com/",
+      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/068/717/datas/medium_square.png",
+      "mode": "online",
+      "location": "Online",
+      "college": null,
+      "organizer": "FrostByte",
+      "deadline": null,
+      "prize_text": "$59,793",
+      "themes": [
+        "Health",
+        "Machine Learning/AI",
+        "Beginner Friendly"
+      ],
+      "participants": 20,
+      "first_seen": "2026-12-04T03:53:32.500428+00:00",
       "is_new": false
     },
     {
@@ -5019,7 +5017,7 @@
         "Productivity",
         "Web"
       ],
-      "participants": 760,
+      "participants": 781,
       "first_seen": "2026-11-03T10:27:01.773249+00:00",
       "is_new": false
     },
@@ -5058,7 +5056,7 @@
         "Enterprise",
         "Productivity"
       ],
-      "participants": 8615,
+      "participants": 9019,
       "first_seen": "2026-10-28T09:17:08.566061+00:00",
       "is_new": false
     },
@@ -5078,66 +5076,27 @@
         "Open Ended",
         "Education"
       ],
-      "participants": 2427,
+      "participants": 2514,
       "first_seen": "2026-10-06T09:45:22.810061+00:00",
       "is_new": false
     },
     {
-      "source": "devpost",
-      "title": "CodeTheCure Winter Hackathon: Advancing the Future of Oncology",
-      "url": "https://codethecure-winter-hackathon.devpost.com/",
-      "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/968/264/datas/medium_square.png",
-      "mode": "online",
-      "location": "Online",
-      "college": null,
-      "organizer": "CodeTheCure",
-      "deadline": "2027-01-06T00:00:00",
-      "prize_text": "$358,620",
-      "themes": [
-        "Education",
-        "Health",
-        "Beginner Friendly"
-      ],
-      "participants": 40,
-      "first_seen": "2026-11-20T10:53:35.480443+00:00",
-      "is_new": false
-    },
-    {
       "source": "unstop",
-      "title": "Promptwar hack2skill",
-      "url": "https://unstop.com/hackathons/promptwar-hack2skill-lovely-professional-university-lpu-punjab-1848639",
-      "thumbnail_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b16e8758b403_img_9563.jpeg",
-      "mode": "online",
-      "location": null,
-      "college": null,
-      "organizer": "Lovely Professional University (LPU), Punjab",
-      "deadline": "2026-12-09T07:00:00+05:30",
-      "prize_text": null,
-      "themes": [
-        "Applied AI",
-        "Prompt Engineering"
-      ],
-      "participants": 10,
-      "first_seen": "2026-12-08T13:55:48.802631+00:00",
-      "is_new": true
-    },
-    {
-      "source": "unstop",
-      "title": "Comminent presents Hacker Town",
-      "url": "https://unstop.com/hackathons/comminent-presents-hacker-town-bmsce-ieee-student-branch-1844747",
-      "thumbnail_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b17e08f751f9_organisation_image-DFcXbUhiEa816715791dszlWB7ddj.png",
+      "title": "Bug2Gold",
+      "url": "https://unstop.com/hackathons/bug2gold-pragati-university-1851982",
+      "thumbnail_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1921482c0ed_whatsapp_image_2026-12-03_at_3_32_36_pm.jpeg",
       "mode": "hybrid",
-      "location": "Bangalore, Karnataka",
+      "location": "Peddapuram, Andhra Pradesh",
       "college": null,
-      "organizer": "BMSCE IEEE Student Branch",
-      "deadline": "2026-12-09T23:59:00+05:30",
+      "organizer": "Pragati university",
+      "deadline": "2026-12-10T00:00:00+05:30",
       "prize_text": null,
       "themes": [
-        "Embedded Systems Engineer",
-        "IoT Engineerig"
+        "Quizzes & Treasure Hunt",
+        "Software Testing"
       ],
-      "participants": 44,
-      "first_seen": "2026-12-08T13:55:48.802631+00:00",
+      "participants": 5,
+      "first_seen": "2026-12-09T15:55:20.660925+00:00",
       "is_new": true
     },
     {
@@ -5155,7 +5114,7 @@
         "Agentic AI Engineer",
         "AI Engineering"
       ],
-      "participants": 1965,
+      "participants": 2147,
       "first_seen": "2026-12-01T20:23:30.726176+00:00",
       "is_new": false
     },
@@ -5174,7 +5133,7 @@
         "Software Development",
         "Quizzes & Treasure Hunt"
       ],
-      "participants": 568,
+      "participants": 613,
       "first_seen": "2026-11-06T10:22:04.696023+00:00",
       "is_new": false
     },
@@ -5193,8 +5152,27 @@
         "Quizzes & Treasure Hunt",
         "Cyber Security"
       ],
-      "participants": 567,
+      "participants": 633,
       "first_seen": "2026-11-17T11:27:52.405091+00:00",
+      "is_new": false
+    },
+    {
+      "source": "unstop",
+      "title": "Comminent presents Hacker Town",
+      "url": "https://unstop.com/hackathons/comminent-presents-hacker-town-bmsce-ieee-student-branch-1844747",
+      "thumbnail_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b185078bee1c_organisation_image-DFcXbUhiEa816715791dszlWB7ddj.png",
+      "mode": "hybrid",
+      "location": "Bangalore, Karnataka",
+      "college": null,
+      "organizer": "BMSCE IEEE Student Branch",
+      "deadline": "2026-12-10T23:59:00+05:30",
+      "prize_text": null,
+      "themes": [
+        "Embedded Systems Engineer",
+        "IoT Engineerig"
+      ],
+      "participants": 152,
+      "first_seen": "2026-12-08T13:55:48.802631+00:00",
       "is_new": false
     },
     {
@@ -5212,7 +5190,7 @@
         "Prompt Engineering",
         "Quizzes & Treasure Hunt"
       ],
-      "participants": 124,
+      "participants": 127,
       "first_seen": "2026-11-13T10:29:48.885061+00:00",
       "is_new": false
     },
@@ -5231,9 +5209,9 @@
         "Quizzes & Treasure Hunt",
         "Online Gaming & Esports"
       ],
-      "participants": 40,
+      "participants": 67,
       "first_seen": "2026-12-08T13:55:48.802631+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "unstop",
@@ -5251,7 +5229,7 @@
         "AI Engineering",
         "Quizzes & Treasure Hunt"
       ],
-      "participants": 824,
+      "participants": 917,
       "first_seen": "2026-11-26T11:51:46.694033+00:00",
       "is_new": false
     },
@@ -5269,9 +5247,28 @@
       "themes": [
         "Applied AI"
       ],
-      "participants": 635,
+      "participants": 687,
       "first_seen": "2026-11-20T10:53:35.480443+00:00",
       "is_new": false
+    },
+    {
+      "source": "unstop",
+      "title": "Hackathon",
+      "url": "https://unstop.com/hackathons/hackathon-vishnu-institute-of-technology-vit-kovvada-andhra-pradesh-1851976",
+      "thumbnail_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6ab110f9a0644_whatsapp_image_2026-09-18_at_9_30_40_pm.jpeg",
+      "mode": "offline",
+      "location": "Bhimavaram, Andhra Pradesh",
+      "college": null,
+      "organizer": "Vishnu Institute of Technology (VIT), Kovvada, Andhra Pradesh",
+      "deadline": "2026-12-12T00:20:29+05:30",
+      "prize_text": null,
+      "themes": [
+        "Software Development",
+        "Quizzes & Treasure Hunt"
+      ],
+      "participants": 5,
+      "first_seen": "2026-12-09T15:55:20.660925+00:00",
+      "is_new": true
     },
     {
       "source": "unstop",
@@ -5287,7 +5284,7 @@
       "themes": [
         "Machine Learning Engineering"
       ],
-      "participants": 221,
+      "participants": 290,
       "first_seen": "2026-12-05T11:29:21.886488+00:00",
       "is_new": false
     },
@@ -5306,7 +5303,7 @@
         "Software Development",
         "Quizzes & Treasure Hunt"
       ],
-      "participants": 122,
+      "participants": 149,
       "first_seen": "2026-12-03T01:34:09.465181+00:00",
       "is_new": false
     },
@@ -5325,7 +5322,7 @@
         "Software Development",
         "Quizzes & Treasure Hunt"
       ],
-      "participants": 931,
+      "participants": 997,
       "first_seen": "2026-11-27T11:44:13.717157+00:00",
       "is_new": false
     },
@@ -5343,7 +5340,7 @@
       "themes": [
         "Software Development"
       ],
-      "participants": 776,
+      "participants": 1001,
       "first_seen": "2026-11-30T12:54:38.585538+00:00",
       "is_new": false
     },
@@ -5362,9 +5359,9 @@
         "Software Development",
         "Cyber Security"
       ],
-      "participants": 25,
+      "participants": 38,
       "first_seen": "2026-12-08T13:55:48.802631+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "unstop",
@@ -5380,7 +5377,7 @@
       "themes": [
         "Software Development"
       ],
-      "participants": 197,
+      "participants": 215,
       "first_seen": "2026-11-30T12:54:38.585538+00:00",
       "is_new": false
     },
@@ -5398,7 +5395,7 @@
       "themes": [
         "Software Development"
       ],
-      "participants": 134,
+      "participants": 145,
       "first_seen": "2026-11-25T12:04:54.748675+00:00",
       "is_new": false
     },
@@ -5417,7 +5414,7 @@
         "Quizzes & Treasure Hunt",
         "Ethical Hacking"
       ],
-      "participants": 926,
+      "participants": 966,
       "first_seen": "2026-11-23T11:45:41.684785+00:00",
       "is_new": false
     },
@@ -5436,7 +5433,7 @@
         "Design Engineer Mechanical",
         "Production and Manufacturing Engineer"
       ],
-      "participants": 23,
+      "participants": 24,
       "first_seen": "2026-12-01T20:23:30.726176+00:00",
       "is_new": false
     },
@@ -5454,7 +5451,7 @@
       "themes": [
         "Software Development"
       ],
-      "participants": 496,
+      "participants": 532,
       "first_seen": "2026-11-20T10:53:35.480443+00:00",
       "is_new": false
     },
@@ -5472,27 +5469,8 @@
       "themes": [
         "Software Development"
       ],
-      "participants": 231,
+      "participants": 240,
       "first_seen": "2026-11-05T10:19:00.955043+00:00",
-      "is_new": false
-    },
-    {
-      "source": "unstop",
-      "title": "Hackrush 2026",
-      "url": "https://unstop.com/hackathons/hackrush-2026-igdtuw-delhi-1799179",
-      "thumbnail_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b0e93d0488f7_Indira_Gandhi_Delhi_Technical_University_for_Women_logo.png",
-      "mode": "hybrid",
-      "location": "New Delhi, Delhi",
-      "college": null,
-      "organizer": "Indira Gandhi Delhi Technical University for Women (IGDTUW), Delhi",
-      "deadline": "2026-12-15T07:55:48+05:30",
-      "prize_text": null,
-      "themes": [
-        "Quizzes & Treasure Hunt",
-        "Artificial Intelligence"
-      ],
-      "participants": 4483,
-      "first_seen": "2026-11-09T10:52:46.688746+00:00",
       "is_new": false
     },
     {
@@ -5509,7 +5487,7 @@
       "themes": [
         "AI Engineering"
       ],
-      "participants": 75,
+      "participants": 88,
       "first_seen": "2026-12-05T11:29:21.886488+00:00",
       "is_new": false
     },
@@ -5527,7 +5505,7 @@
       "themes": [
         "Applied Research"
       ],
-      "participants": 801,
+      "participants": 838,
       "first_seen": "2026-11-10T10:45:27.219846+00:00",
       "is_new": false
     },
@@ -5548,7 +5526,7 @@
         "Software Development",
         "Quizzes & Treasure Hunt"
       ],
-      "participants": 1084,
+      "participants": 1145,
       "first_seen": "2026-11-19T11:05:54.387244+00:00",
       "is_new": false
     },
@@ -5566,7 +5544,7 @@
       "themes": [
         "Frontend Development"
       ],
-      "participants": 153,
+      "participants": 176,
       "first_seen": "2026-12-04T03:53:32.500428+00:00",
       "is_new": false
     },
@@ -5585,7 +5563,7 @@
         "Agentic AI Engineer",
         "Full Stack Development"
       ],
-      "participants": 1566,
+      "participants": 1687,
       "first_seen": "2026-11-19T11:05:54.387244+00:00",
       "is_new": false
     },
@@ -5604,7 +5582,7 @@
         "Software Development",
         "Quizzes & Treasure Hunt"
       ],
-      "participants": 4,
+      "participants": 5,
       "first_seen": "2026-11-24T13:15:20.064174+00:00",
       "is_new": false
     },
@@ -5624,7 +5602,7 @@
         "Machine Learning/AI",
         "Productivity"
       ],
-      "participants": 777,
+      "participants": 805,
       "first_seen": "2026-10-06T09:45:22.810061+00:00",
       "is_new": false
     },
@@ -5643,7 +5621,7 @@
         "Quizzes & Treasure Hunt",
         "Software Testing"
       ],
-      "participants": 30,
+      "participants": 46,
       "first_seen": "2026-12-07T12:38:50.025905+00:00",
       "is_new": false
     },
@@ -5662,7 +5640,7 @@
         "Software Development",
         "Full Stack Development"
       ],
-      "participants": 9,
+      "participants": 12,
       "first_seen": "2026-12-05T11:29:21.886488+00:00",
       "is_new": false
     },
@@ -5686,6 +5664,25 @@
     },
     {
       "source": "unstop",
+      "title": "Road Safety Hackathon 2027",
+      "url": "https://unstop.com/hackathons/road-safety-innovation-challenge-and-hackathon-2027-iit-madras-1849206",
+      "thumbnail_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b18f7411274e_iitmlogo120.png",
+      "mode": "online",
+      "location": null,
+      "college": null,
+      "organizer": "Indian Institute of Technology (IIT), Madras",
+      "deadline": "2026-12-20T23:59:00+05:30",
+      "prize_text": null,
+      "themes": [
+        "Applied Research",
+        "Software Development"
+      ],
+      "participants": 84,
+      "first_seen": "2026-12-09T15:55:20.660925+00:00",
+      "is_new": true
+    },
+    {
+      "source": "unstop",
       "title": "DATAXSCAPE 2.0",
       "url": "https://unstop.com/hackathons/dataxscape-20-panimalar-engineering-college-pec-chennai-1834806",
       "thumbnail_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b0c60f3b2985_untitled_design.png",
@@ -5698,7 +5695,7 @@
       "themes": [
         "Data Science"
       ],
-      "participants": 374,
+      "participants": 426,
       "first_seen": "2026-12-01T20:23:30.726176+00:00",
       "is_new": false
     },
@@ -5716,9 +5713,47 @@
       "themes": [
         "Cloud Computing"
       ],
-      "participants": 1619,
+      "participants": 1861,
       "first_seen": "2026-11-22T10:41:06.197987+00:00",
       "is_new": false
+    },
+    {
+      "source": "unstop",
+      "title": "Hackathon/Codechallenges",
+      "url": "https://unstop.com/hackathons/hackathoncodechallenges-axis-institute-of-technology-and-management-1850693",
+      "thumbnail_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b1857462de45_organisation_image-fLai4bNIkI1981412419uZbtmI4KZj.png",
+      "mode": "online",
+      "location": null,
+      "college": null,
+      "organizer": "Axis Institute of Technology and Management",
+      "deadline": "2026-12-22T00:00:00+05:30",
+      "prize_text": null,
+      "themes": [
+        "Software Development",
+        "Quizzes & Treasure Hunt"
+      ],
+      "participants": 24,
+      "first_seen": "2026-12-09T15:55:20.660925+00:00",
+      "is_new": true
+    },
+    {
+      "source": "unstop",
+      "title": "BUG2GOLD",
+      "url": "https://unstop.com/hackathons/bug2gold-pragati-engineering-college-pec-surampalem-1850229",
+      "thumbnail_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b182822dce79_images__1_.jpeg",
+      "mode": "online",
+      "location": null,
+      "college": null,
+      "organizer": "Pragati Engineering College (PEC), Surampalem",
+      "deadline": "2026-12-22T00:00:00+05:30",
+      "prize_text": null,
+      "themes": [
+        "Quizzes & Treasure Hunt",
+        "Software Testing"
+      ],
+      "participants": 5,
+      "first_seen": "2026-12-09T15:55:20.660925+00:00",
+      "is_new": true
     },
     {
       "source": "unstop",
@@ -5735,7 +5770,7 @@
         "Agentic AI Engineer",
         "Full Stack Development"
       ],
-      "participants": 905,
+      "participants": 1010,
       "first_seen": "2026-12-03T01:34:09.465181+00:00",
       "is_new": false
     },
@@ -5755,9 +5790,28 @@
         "Project Management",
         "Learning & Development"
       ],
-      "participants": 173,
+      "participants": 193,
       "first_seen": "2026-12-04T03:53:32.500428+00:00",
       "is_new": false
+    },
+    {
+      "source": "unstop",
+      "title": "JustCodeIt Hackathon",
+      "url": "https://unstop.com/hackathons/justcodeit-hackathon-justcode-1850966",
+      "thumbnail_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b187c6d162ab_justcode_unstop_logo_724x724.png",
+      "mode": "online",
+      "location": null,
+      "college": null,
+      "organizer": "JustCode",
+      "deadline": "2026-12-25T00:00:00+05:30",
+      "prize_text": null,
+      "themes": [
+        "Software Development",
+        "Quizzes & Treasure Hunt"
+      ],
+      "participants": 87,
+      "first_seen": "2026-12-09T15:55:20.660925+00:00",
+      "is_new": true
     },
     {
       "source": "unstop",
@@ -5774,7 +5828,7 @@
         "Software Development",
         "Quizzes & Treasure Hunt"
       ],
-      "participants": 370,
+      "participants": 383,
       "first_seen": "2026-10-20T08:10:13.279811+00:00",
       "is_new": false
     },
@@ -5793,7 +5847,7 @@
         "Agentic AI Engineer",
         "Full Stack Development"
       ],
-      "participants": 1232,
+      "participants": 1337,
       "first_seen": "2026-11-26T11:51:46.694033+00:00",
       "is_new": false
     },
@@ -5812,7 +5866,7 @@
         "Quizzes & Treasure Hunt",
         "Artificial Intelligence"
       ],
-      "participants": 347,
+      "participants": 362,
       "first_seen": "2026-11-22T10:41:06.197987+00:00",
       "is_new": false
     },
@@ -5831,7 +5885,7 @@
         "Software Development",
         "Full Stack Development"
       ],
-      "participants": 31783,
+      "participants": 31803,
       "first_seen": "2026-11-16T10:36:52.970312+00:00",
       "is_new": false
     },
@@ -5849,7 +5903,7 @@
       "themes": [
         "Artificial Intelligence"
       ],
-      "participants": 1734,
+      "participants": 1824,
       "first_seen": "2026-11-26T11:51:46.694033+00:00",
       "is_new": false
     },
@@ -5857,7 +5911,7 @@
       "source": "unstop",
       "title": "CodeOfDuty Hackathon",
       "url": "https://unstop.com/hackathons/codeofduty-hackathon-wecodecoders-1845013",
-      "thumbnail_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b142d473d4c6_organisation_image-rdEtvQYYD71680906289sZyR2sXLs8.png",
+      "thumbnail_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b1820bb374ac_organisation_image-rdEtvQYYD71680906289sZyR2sXLs8.png",
       "mode": "online",
       "location": null,
       "college": null,
@@ -5869,7 +5923,7 @@
         "Agentic AI Engineer",
         "AI Engineering"
       ],
-      "participants": 553,
+      "participants": 726,
       "first_seen": "2026-12-06T11:22:06.475100+00:00",
       "is_new": false
     },
@@ -5888,15 +5942,15 @@
         "Software Development",
         "Quizzes & Treasure Hunt"
       ],
-      "participants": 3,
+      "participants": 26,
       "first_seen": "2026-12-08T13:55:48.802631+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "unstop",
-      "title": "The Finance X Game Theory Competition",
+      "title": "Bulls and Bears: The Finance X Game Theory Competition",
       "url": "https://unstop.com/hackathons/bot-folio-indian-institute-of-management-iim-kozhikode-kochi-campus-1837310",
-      "thumbnail_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b1713a89927e_IIMK.png",
+      "thumbnail_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b193918a40fe_IIMK.png",
       "mode": "online",
       "location": "Cochin, Kerala",
       "college": null,
@@ -5907,7 +5961,7 @@
         "Quizzes & Treasure Hunt",
         "AI Engineering"
       ],
-      "participants": 56,
+      "participants": 98,
       "first_seen": "2026-12-04T03:53:32.500428+00:00",
       "is_new": false
     },
@@ -5927,7 +5981,7 @@
         "Agentic AI Engineer",
         "Full Stack Development"
       ],
-      "participants": 719,
+      "participants": 770,
       "first_seen": "2026-11-27T11:44:13.717157+00:00",
       "is_new": false
     },
@@ -5946,9 +6000,9 @@
         "Agentic AI Engineer",
         "Full Stack Development"
       ],
-      "participants": 159,
+      "participants": 393,
       "first_seen": "2026-12-08T13:55:48.802631+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "unstop",
@@ -5965,7 +6019,7 @@
         "Agentic AI Engineer",
         "Full Stack Development"
       ],
-      "participants": 851,
+      "participants": 872,
       "first_seen": "2026-11-29T11:28:04.213063+00:00",
       "is_new": false
     },
@@ -5984,7 +6038,7 @@
         "Software Development",
         "Cloud Computing"
       ],
-      "participants": 628,
+      "participants": 741,
       "first_seen": "2026-11-30T12:54:38.585538+00:00",
       "is_new": false
     },
@@ -6003,7 +6057,7 @@
         "Software Development",
         "Artificial Intelligence"
       ],
-      "participants": 725,
+      "participants": 772,
       "first_seen": "2026-10-27T08:37:46.913029+00:00",
       "is_new": false
     },
@@ -6022,7 +6076,7 @@
         "Software Development",
         "Event Management"
       ],
-      "participants": 640,
+      "participants": 668,
       "first_seen": "2026-10-06T09:45:22.810061+00:00",
       "is_new": false
     },
@@ -6041,7 +6095,7 @@
         "Artificial Intelligence",
         "AI Engineering"
       ],
-      "participants": 1019,
+      "participants": 1033,
       "first_seen": "2026-10-06T09:45:22.810061+00:00",
       "is_new": false
     },
@@ -6060,7 +6114,7 @@
         "Robotics Engineer",
         "Games & Sports"
       ],
-      "participants": 337,
+      "participants": 343,
       "first_seen": "2026-10-06T09:45:22.810061+00:00",
       "is_new": false
     },
@@ -6098,7 +6152,7 @@
         "Strategy & Planning",
         "Founder\u2019s Office"
       ],
-      "participants": 169,
+      "participants": 172,
       "first_seen": "2026-10-06T09:45:22.810061+00:00",
       "is_new": false
     },
@@ -6155,7 +6209,7 @@
       "themes": [
         "Quizzes & Treasure Hunt"
       ],
-      "participants": 562,
+      "participants": 567,
       "first_seen": "2026-10-06T09:45:22.810061+00:00",
       "is_new": false
     },
@@ -6175,7 +6229,7 @@
         "Games & Sports",
         "Mechanical Engineer"
       ],
-      "participants": 211,
+      "participants": 215,
       "first_seen": "2026-10-06T09:45:22.810061+00:00",
       "is_new": false
     },
@@ -6195,7 +6249,7 @@
         "Cyber Security",
         "Ethical Hacking"
       ],
-      "participants": 183,
+      "participants": 186,
       "first_seen": "2026-10-06T09:45:22.810061+00:00",
       "is_new": false
     },
@@ -6214,7 +6268,7 @@
         "Software Development",
         "Quizzes & Treasure Hunt"
       ],
-      "participants": 283,
+      "participants": 287,
       "first_seen": "2026-10-06T09:45:22.810061+00:00",
       "is_new": false
     },
@@ -6233,7 +6287,7 @@
         "Mechanical Engineer",
         "Design Engineer Mechanical"
       ],
-      "participants": 214,
+      "participants": 216,
       "first_seen": "2026-10-06T09:45:22.810061+00:00",
       "is_new": false
     },
@@ -6289,7 +6343,7 @@
       "themes": [
         "Robotics Engineer"
       ],
-      "participants": 157,
+      "participants": 158,
       "first_seen": "2026-10-06T09:45:22.810061+00:00",
       "is_new": false
     },
@@ -6308,7 +6362,7 @@
         "Robotics Engineer",
         "Games & Sports"
       ],
-      "participants": 322,
+      "participants": 325,
       "first_seen": "2026-10-06T09:45:22.810061+00:00",
       "is_new": false
     },
@@ -6326,7 +6380,7 @@
       "themes": [
         "Strategy & Planning"
       ],
-      "participants": 938,
+      "participants": 945,
       "first_seen": "2026-10-06T09:45:22.810061+00:00",
       "is_new": false
     },
@@ -6345,7 +6399,7 @@
         "Product Management",
         "Quizzes & Treasure Hunt"
       ],
-      "participants": 1232,
+      "participants": 1240,
       "first_seen": "2026-10-06T09:45:22.810061+00:00",
       "is_new": false
     },
@@ -6364,7 +6418,7 @@
         "Investment Management",
         "Quizzes & Treasure Hunt"
       ],
-      "participants": 330,
+      "participants": 332,
       "first_seen": "2026-10-06T09:45:22.810061+00:00",
       "is_new": false
     },
@@ -6382,7 +6436,7 @@
       "themes": [
         "Others"
       ],
-      "participants": 68,
+      "participants": 74,
       "first_seen": "2026-12-07T12:38:50.025905+00:00",
       "is_new": false
     },
@@ -6400,7 +6454,7 @@
       "themes": [
         "Software Development"
       ],
-      "participants": 26,
+      "participants": 30,
       "first_seen": "2026-12-04T03:53:32.500428+00:00",
       "is_new": false
     },
@@ -6419,9 +6473,27 @@
         "Cyber Security",
         "Ethical Hacking"
       ],
-      "participants": 207,
+      "participants": 239,
       "first_seen": "2026-12-04T03:53:32.500428+00:00",
       "is_new": false
+    },
+    {
+      "source": "unstop",
+      "title": "CODEATHON '27 \u2013 Innovate. Build. Transform.",
+      "url": "https://unstop.com/hackathons/codeathon-27-innovate-build-transform-sri-eshwar-college-of-engineering-sece-1852523",
+      "thumbnail_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1963b84a78a_whatsapp_image_2026-12-07_at_12_17_15_pm.jpeg",
+      "mode": "hybrid",
+      "location": "Coimbatore, Tamil Nadu",
+      "college": null,
+      "organizer": "Sri Eshwar College of Engineering (SECE)",
+      "deadline": "2027-01-03T00:00:00+05:30",
+      "prize_text": null,
+      "themes": [
+        "Software Development"
+      ],
+      "participants": 2,
+      "first_seen": "2026-12-09T15:55:20.660925+00:00",
+      "is_new": true
     },
     {
       "source": "unstop",
@@ -6438,7 +6510,7 @@
         "Network Administration",
         "IT Operations"
       ],
-      "participants": 92,
+      "participants": 107,
       "first_seen": "2026-12-01T20:23:30.726176+00:00",
       "is_new": false
     },
@@ -6456,9 +6528,28 @@
       "themes": [
         "Software Development"
       ],
-      "participants": 863,
+      "participants": 892,
       "first_seen": "2026-11-01T10:02:28.586598+00:00",
       "is_new": false
+    },
+    {
+      "source": "unstop",
+      "title": "30-Day AI Agent Challenge \u2013 Build a Working AI Agent, Get It Verified | OfEd Professionals",
+      "url": "https://unstop.com/hackathons/30-day-ai-agent-challenge-build-a-working-ai-agent-get-it-verified-ofed-professionals-ofpeople-foundation-1850452",
+      "thumbnail_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b1849a4f3ba9_organisation_image-jAYD8NfLdU1436358579jnb2YZNStd.png",
+      "mode": "online",
+      "location": null,
+      "college": null,
+      "organizer": "Ofpeople Foundation",
+      "deadline": "2027-01-07T00:00:00+05:30",
+      "prize_text": null,
+      "themes": [
+        "Agentic AI Engineer",
+        "AI Engineering"
+      ],
+      "participants": 9,
+      "first_seen": "2026-12-09T15:55:20.660925+00:00",
+      "is_new": true
     },
     {
       "source": "unstop",
@@ -6474,7 +6565,7 @@
       "themes": [
         "Applied Research"
       ],
-      "participants": 2136,
+      "participants": 2149,
       "first_seen": "2026-10-06T09:45:22.810061+00:00",
       "is_new": false
     },
@@ -6494,9 +6585,9 @@
         "Agentic AI Engineer",
         "Full Stack Development"
       ],
-      "participants": 21,
+      "participants": 173,
       "first_seen": "2026-12-08T13:55:48.802631+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "unstop",
@@ -6512,7 +6603,7 @@
       "themes": [
         "Quizzes & Treasure Hunt"
       ],
-      "participants": 70,
+      "participants": 91,
       "first_seen": "2026-12-07T12:38:50.025905+00:00",
       "is_new": false
     },
@@ -6531,9 +6622,28 @@
         "Software Development",
         "Quizzes & Treasure Hunt"
       ],
-      "participants": 508,
+      "participants": 555,
       "first_seen": "2026-11-28T11:19:45.833919+00:00",
       "is_new": false
+    },
+    {
+      "source": "unstop",
+      "title": "Code Wars",
+      "url": "https://unstop.com/hackathons/code-wars-prometeo-70-indian-institute-of-technology-iit-jodhpur-1852167",
+      "thumbnail_url": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b195b814daf9_logo.png",
+      "mode": "offline",
+      "location": "Jodhpur, Rajasthan",
+      "college": null,
+      "organizer": "Indian Institute of Technology (IIT), Jodhpur",
+      "deadline": "2027-01-16T00:00:00+05:30",
+      "prize_text": null,
+      "themes": [
+        "Quizzes & Treasure Hunt",
+        "Online Gaming & Esports"
+      ],
+      "participants": 8,
+      "first_seen": "2026-12-09T15:55:20.660925+00:00",
+      "is_new": true
     },
     {
       "source": "unstop",
@@ -6549,7 +6659,7 @@
       "themes": [
         "Software Development"
       ],
-      "participants": 459,
+      "participants": 508,
       "first_seen": "2026-12-01T20:23:30.726176+00:00",
       "is_new": false
     },
@@ -6568,7 +6678,7 @@
         "Software Development",
         "Quizzes & Treasure Hunt"
       ],
-      "participants": 787,
+      "participants": 835,
       "first_seen": "2026-11-23T11:45:41.684785+00:00",
       "is_new": false
     },
@@ -6587,9 +6697,9 @@
         "Data Analysis",
         "Data Science"
       ],
-      "participants": 48,
+      "participants": 112,
       "first_seen": "2026-12-08T13:55:48.802631+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "source": "unstop",
@@ -6606,7 +6716,7 @@
         "Software Development",
         "Quizzes & Treasure Hunt"
       ],
-      "participants": 222,
+      "participants": 236,
       "first_seen": "2026-11-27T11:44:13.717157+00:00",
       "is_new": false
     },
@@ -6625,7 +6735,7 @@
         "Prompt Engineering",
         "Quizzes & Treasure Hunt"
       ],
-      "participants": 542,
+      "participants": 568,
       "first_seen": "2026-10-29T09:18:12.575605+00:00",
       "is_new": false
     },
@@ -6644,7 +6754,7 @@
         "Quizzes & Treasure Hunt",
         "Ethical Hacking"
       ],
-      "participants": 400,
+      "participants": 443,
       "first_seen": "2026-11-29T11:28:04.213063+00:00",
       "is_new": false
     },
@@ -6662,7 +6772,7 @@
       "themes": [
         "Software Development"
       ],
-      "participants": 401,
+      "participants": 446,
       "first_seen": "2026-11-19T11:05:54.387244+00:00",
       "is_new": false
     },
@@ -6680,7 +6790,7 @@
       "themes": [
         "Software Development"
       ],
-      "participants": 196,
+      "participants": 229,
       "first_seen": "2026-12-04T03:53:32.500428+00:00",
       "is_new": false
     },
@@ -6698,7 +6808,7 @@
       "themes": [
         "Applied AI"
       ],
-      "participants": 130,
+      "participants": 147,
       "first_seen": "2026-12-01T20:23:30.726176+00:00",
       "is_new": false
     },
@@ -6717,7 +6827,7 @@
         "Design Engineer Mechanical",
         "Quizzes & Treasure Hunt"
       ],
-      "participants": 224,
+      "participants": 229,
       "first_seen": "2026-11-07T09:36:30.500237+00:00",
       "is_new": false
     },
@@ -6737,7 +6847,7 @@
         "Fintech",
         "Machine Learning/AI"
       ],
-      "participants": 60,
+      "participants": 61,
       "first_seen": "2026-11-29T11:28:04.213063+00:00",
       "is_new": false
     }
